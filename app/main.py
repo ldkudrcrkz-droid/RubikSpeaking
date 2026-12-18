@@ -95,7 +95,7 @@ async def websocket_asr(
                 else:
                     last_text = text
             else:
-                # Send lightweight latency heartbeat so UI stays live
+
                 await websocket.send_json({
                     "type": "metrics",
                     "latency_ms": result["latency_ms"],

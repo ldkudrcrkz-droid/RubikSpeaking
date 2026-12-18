@@ -345,3 +345,6 @@
 {"model": "zipformer-v2", "transcript": "UP", "moves": ["U"], "commands": [], "latency_ms": 22.09, "rtf": 0.2589, "timestamp": "2026-12-18T14:56:18.748284+00:00"}
 {"model": "zipformer-v2", "transcript": "TOOSE STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 24.7, "rtf": 0.2895, "timestamp": "2026-12-18T14:56:20.970395+00:00"}
 {"model": "zipformer-v2", "transcript": "WE SAT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 21.33, "rtf": 0.25, "timestamp": "2026-12-18T14:56:27.366772+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT", "moves": ["L"], "commands": [], "latency_ms": 17.82, "rtf": 0.2089, "timestamp": "2026-12-18T15:16:34.564189+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT UP CROPPED TWICE", "moves": [], "commands": [], "latency_ms": 18.38, "rtf": 0.2155, "timestamp": "2026-12-18T15:16:37.384659+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT CONDER LOCKWISE DOWN COUNTER CLOCKWISE LEFT", "moves": ["D'", "L"], "commands": [], "latency_ms": 19.93, "rtf": 0.2336, "timestamp": "2026-12-18T15:16:47.377969+00:00"}

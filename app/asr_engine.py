@@ -23,7 +23,6 @@ def _pick_onnx(files: List[Path], keyword: str) -> Optional[Path]:
     matches = [f for f in files if keyword in f.name.lower() and f.suffix == ".onnx"]
     if not matches:
         return None
-    # Prefer int8 quantized models for lower latency on CPU, else first match
     int8 = [f for f in matches if "int8" in f.name.lower()]
     return sorted(int8)[0] if int8 else sorted(matches)[0]
 

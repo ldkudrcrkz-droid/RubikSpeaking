@@ -39,7 +39,6 @@ MODIFIERS: Dict[str, str] = {
     "2": "2",
 }
 
-# Filler words allowed between a negation word and the negated face/command
 NEGATION_FILLERS: Set[str] = {
     "rotate", "turn", "move", "spin", "twist", "do", "the", "a", "face", "side", "cube", "please"
 }
@@ -48,13 +47,11 @@ NEGATION_WORDS: Set[str] = {
     "no", "not", "dont", "never", "cancel", "skip"
 }
 
-# Multi-word negation phrases (e.g., "do not")
 NEGATION_PHRASES: Set[Tuple[str, ...]] = {
     ("do", "not"),
     ("please", "dont"),
 }
 
-# Connectors allowed between a face word and its direction/count modifier
 MOVE_CONNECTORS: Set[str] = {"for", "a", "the", "by", "of"}
 
 CONTROL_COMMANDS: Dict[str, str] = {
@@ -158,42 +155,36 @@ def _consume_move(words: List[str], start: int) -> Tuple[List[str], int]:
     i = start + 1
     n = len(words)
 
-    direction = ""   # "" (CW) or "'" (CCW)
-    repeat = 1       # 1, 2 (half/twice/two), or 3 (three times)
+    direction = ""   
+    repeat = 1       
 
     while i < n:
         w = words[i]
 
-        # Stop immediately if a new face, control command, or negation begins
         if w in FACE_MAP or w in CONTROL_COMMANDS or w in NEGATION_WORDS:
             break
         if i + 1 < n and (w, words[i + 1]) in NEGATION_PHRASES:
             break
 
-        # "counter clockwise" / "anti clockwise"
         if w in ("counter", "anti") and i + 1 < n and words[i + 1] == "clockwise":
             direction = "'"
             i += 2
             continue
 
-        # "clockwise"
         if w == "clockwise":
             i += 1
             continue
 
-        # "three times" / "3 times"
         if w in ("three", "3") and i + 1 < n and words[i + 1] in ("time", "times"):
             repeat = 3
             i += 2
             continue
 
-        # "two times" / "2 times"
         if w in ("two", "2") and i + 1 < n and words[i + 1] in ("time", "times"):
             repeat = 2
             i += 2
             continue
 
-        # "for half a turn" / "half a turn" / "half turn"
         if w == "half":
             repeat = 2
             i += 1
@@ -203,7 +194,6 @@ def _consume_move(words: List[str], start: int) -> Tuple[List[str], int]:
                 i += 1
             continue
 
-        # Standard single-word modifiers (prime, crime, two, to, twice, double, counter, etc.)
         if w in MODIFIERS:
             mod = MODIFIERS[w]
             if mod == "'":
@@ -213,7 +203,6 @@ def _consume_move(words: List[str], start: int) -> Tuple[List[str], int]:
             i += 1
             continue
 
-        # Connectors like "for", "a" ONLY if followed by a valid modifier
         if w in MOVE_CONNECTORS and i + 1 < n:
             nxt = words[i + 1]
             if nxt in ("half", "double", "twice", "two", "three", "2", "3", "counter", "anti", "clockwise"):
@@ -242,7 +231,7 @@ def parse_tokens(words: List[str]) -> Tuple[List[str], List[str]]:
     negate_next = False
 
     while i < n:
-        # 1. Check multi-word negation phrases ("do not")
+
         if i + 1 < n and (words[i], words[i + 1]) in NEGATION_PHRASES:
             negate_next = True
             i += 2
@@ -250,13 +239,11 @@ def parse_tokens(words: List[str]) -> Tuple[List[str], List[str]]:
 
         w = words[i]
 
-        # 2. Single-word negation ("no", "not", "dont", "never", "cancel", "skip")
         if w in NEGATION_WORDS:
             negate_next = True
             i += 1
             continue
 
-        # 3. Check multi-word phrase commands first (longest match wins)
         matched_len = 0
         matched_cmd = None
         for length in range(min(MAX_PHRASE_LEN, n - i), 1, -1):
@@ -273,7 +260,6 @@ def parse_tokens(words: List[str]) -> Tuple[List[str], List[str]]:
             i += matched_len
             continue
 
-        # 4. Single-word control commands
         if w in CONTROL_COMMANDS:
             if negate_next:
                 negate_next = False
@@ -282,7 +268,6 @@ def parse_tokens(words: List[str]) -> Tuple[List[str], List[str]]:
             i += 1
             continue
 
-        # 5. Face moves (+ optional natural or short modifiers)
         if w in FACE_MAP:
             parsed_moves, next_i = _consume_move(words, i)
             if negate_next:
@@ -292,7 +277,6 @@ def parse_tokens(words: List[str]) -> Tuple[List[str], List[str]]:
             i = next_i
             continue
 
-        # 6. Filler words keep negation alive; other words clear dangling negation
         if negate_next and w not in NEGATION_FILLERS:
             negate_next = False
 
@@ -332,7 +316,6 @@ class IncrementalCommandParser:
             return 0
         n = len(stable_words)
 
-        # 1. Dangling negation at the tail (e.g. "no", "dont rotate", "do not turn")
         idx = n - 1
         while idx >= 0 and stable_words[idx] in NEGATION_FILLERS:
             idx -= 1
@@ -343,19 +326,15 @@ class IncrementalCommandParser:
         if stable_words[-1] == "do":
             return 1
 
-        # 2. Complete phrase command at tail -> safe to emit immediately
         for m in range(min(MAX_PHRASE_LEN, n), 1, -1):
             if tuple(stable_words[-m:]) in PHRASE_COMMANDS:
                 return 0
 
-        # 3. Incomplete phrase prefix at tail (e.g. "back to", "reset", "stop")
         max_k = min(MAX_PHRASE_LEN - 1, n)
         for k in range(max_k, 0, -1):
             if tuple(stable_words[-k:]) in PHRASE_PREFIXES:
                 start_idx = self._extend_for_negation(stable_words, n - k)
                 return n - start_idx
-
-        # 4. Incomplete face + modifier expression at tail
         tail_mod_tokens = (
             set(MODIFIERS.keys())
             | MOVE_CONNECTORS
@@ -387,9 +366,7 @@ class IncrementalCommandParser:
         if is_final:
             safe_end = len(words)
         else:
-            # Always hold back the currently-decoding final word (words[-1])
-            # so partial BPE subwords ("don", "sto", "res", "tim") are never
-            # prematurely consumed before the full word completes.
+    
             stable_count = len(words) - 1
             if stable_count <= self.emitted_word_count:
                 return [], []
