@@ -1,0 +1,347 @@
+{"model": "zipformer-20m", "transcript": "RIGHT", "moves": ["R"], "commands": [], "latency_ms": 21.58, "rtf": 0.253, "timestamp": "2026-12-18T13:44:12.719327+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT THEN LEFT", "moves": ["L"], "commands": [], "latency_ms": 21.92, "rtf": 0.257, "timestamp": "2026-12-18T13:44:22.621101+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE UP THEN GO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 22.78, "rtf": 0.267, "timestamp": "2026-12-18T13:44:47.375477+00:00"}
+{"model": "zipformer-20m", "transcript": "COUNTERCLOCKWISE", "moves": [], "commands": [], "latency_ms": 22.28, "rtf": 0.2612, "timestamp": "2026-12-18T13:44:54.716166+00:00"}
+{"model": "zipformer-20m", "transcript": "SOMEBODY", "moves": [], "commands": [], "latency_ms": 21.39, "rtf": 0.2507, "timestamp": "2026-12-18T13:45:00.175963+00:00"}
+{"model": "zipformer-20m", "transcript": "A PRIME", "moves": [], "commands": [], "latency_ms": 22.06, "rtf": 0.2586, "timestamp": "2026-12-18T13:45:02.056793+00:00"}
+{"model": "zipformer-20m", "transcript": "ABUSEAH", "moves": [], "commands": [], "latency_ms": 28.53, "rtf": 0.3344, "timestamp": "2026-12-18T13:45:04.964108+00:00"}
+{"model": "zipformer-20m", "transcript": "COLON AU DIAPOA", "moves": [], "commands": [], "latency_ms": 23.62, "rtf": 0.2769, "timestamp": "2026-12-18T13:45:12.300131+00:00"}
+{"model": "zipformer-20m", "transcript": "UM BE ROTATE MIDDLE", "moves": [], "commands": [], "latency_ms": 23.13, "rtf": 0.2711, "timestamp": "2026-12-18T13:45:35.331746+00:00"}
+{"model": "zipformer-20m", "transcript": "I WON BIASOPOLO DI RUBICTOR DIA COMMENT GAGIMITO ARPRIME", "moves": [], "commands": [], "latency_ms": 23.95, "rtf": 0.2807, "timestamp": "2026-12-18T13:45:46.651515+00:00"}
+{"model": "zipformer-20m", "transcript": "A PRIME UP DOWN", "moves": ["D"], "commands": [], "latency_ms": 20.72, "rtf": 0.2429, "timestamp": "2026-12-18T13:45:48.519367+00:00"}
+{"model": "zipformer-20m", "transcript": "TO", "moves": [], "commands": [], "latency_ms": 20.6, "rtf": 0.2415, "timestamp": "2026-12-18T13:45:50.739002+00:00"}
+{"model": "zipformer-20m", "transcript": "MA TO BE A SAMULADY INITI", "moves": [], "commands": [], "latency_ms": 21.49, "rtf": 0.2519, "timestamp": "2026-12-18T13:45:59.449496+00:00"}
+{"model": "zipformer-20m", "transcript": "ER", "moves": [], "commands": [], "latency_ms": 23.17, "rtf": 0.2716, "timestamp": "2026-12-18T13:46:02.601668+00:00"}
+{"model": "zipformer-20m", "transcript": "NEBU NOT ANY COMMANDA GUINEA WRAP UP A RIGHT LEFT", "moves": ["L"], "commands": [], "latency_ms": 22.77, "rtf": 0.2669, "timestamp": "2026-12-18T13:46:07.500524+00:00"}
+{"model": "zipformer-20m", "transcript": "AUGOS WAS INTEGRITY", "moves": [], "commands": [], "latency_ms": 23.05, "rtf": 0.2702, "timestamp": "2026-12-18T13:46:14.151308+00:00"}
+{"model": "zipformer-20m", "transcript": "VON BRIM", "moves": [], "commands": [], "latency_ms": 20.33, "rtf": 0.2383, "timestamp": "2026-12-18T13:46:16.118409+00:00"}
+{"model": "zipformer-20m", "transcript": "GENERAL PREMBLE MISSIEUR", "moves": [], "commands": [], "latency_ms": 19.55, "rtf": 0.2291, "timestamp": "2026-12-18T13:46:21.577313+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE TO", "moves": [], "commands": [], "latency_ms": 21.51, "rtf": 0.2521, "timestamp": "2026-12-18T13:46:24.388972+00:00"}
+{"model": "zipformer-20m", "transcript": "GO GO TO MODEL A MANI MAY", "moves": [], "commands": [], "latency_ms": 21.8, "rtf": 0.2555, "timestamp": "2026-12-18T13:46:31.130183+00:00"}
+{"model": "zipformer-20m", "transcript": "PRIME", "moves": [], "commands": [], "latency_ms": 21.95, "rtf": 0.2573, "timestamp": "2026-12-18T13:46:36.599408+00:00"}
+{"model": "zipformer-20m", "transcript": "DEAR PRIME BRON BISANIA TARIKU BRIN YOU WANT TO GO ON AGAIN MOVOCA MOBACAGINIA BUT I AM PRIME TO UNDERCLAWIS", "moves": [], "commands": [], "latency_ms": 20.26, "rtf": 0.2375, "timestamp": "2026-12-18T13:46:46.498808+00:00"}
+{"model": "zipformer-20m", "transcript": "THE IDEA COLOMED RUBIC TO BERSAGNA MOVES MOPINITU DE PASI SARA GERUMDIAM COLOR DIADA PRIMARY DE FANTA CLOFUAY SIMUTERE", "moves": [], "commands": [], "latency_ms": 21.96, "rtf": 0.2574, "timestamp": "2026-12-18T13:46:56.420351+00:00"}
+{"model": "zipformer-20m", "transcript": "MY WAY I WENT AWAY I WANT TO OWN A", "moves": [], "commands": [], "latency_ms": 23.27, "rtf": 0.2727, "timestamp": "2026-12-18T13:47:07.341341+00:00"}
+{"model": "zipformer-20m", "transcript": "LOOK HE CRIED THE IDEA", "moves": [], "commands": [], "latency_ms": 21.09, "rtf": 0.2472, "timestamp": "2026-12-18T13:47:13.399328+00:00"}
+{"model": "zipformer-20m", "transcript": "YOU YOU SAID YOU SAID TO THE DEVOTER RAVIZA BLINI HAD ANY", "moves": [], "commands": [], "latency_ms": 27.64, "rtf": 0.324, "timestamp": "2026-12-18T13:47:21.085518+00:00"}
+{"model": "zipformer-20m", "transcript": "YUGA", "moves": [], "commands": [], "latency_ms": 30.39, "rtf": 0.3562, "timestamp": "2026-12-18T13:47:36.788622+00:00"}
+{"model": "zipformer-20m", "transcript": "WELL I DON'T KNOW I WANT TO", "moves": [], "commands": [], "latency_ms": 21.82, "rtf": 0.2557, "timestamp": "2026-12-18T13:47:45.749609+00:00"}
+{"model": "zipformer-20m", "transcript": "A PICCOLO GUACAGINIA SOMEHATEURIAN ATAN ALDO", "moves": [], "commands": [], "latency_ms": 20.14, "rtf": 0.2361, "timestamp": "2026-12-18T13:47:59.828151+00:00"}
+{"model": "zipformer-20m", "transcript": "GUA GACOPE GERANDRIO WORLD PROBLEM YEAHPA", "moves": [], "commands": [], "latency_ms": 20.6, "rtf": 0.2415, "timestamp": "2026-12-18T13:48:03.668438+00:00"}
+{"model": "zipformer-20m", "transcript": "CHE", "moves": [], "commands": [], "latency_ms": 21.14, "rtf": 0.2478, "timestamp": "2026-12-18T13:48:04.948882+00:00"}
+{"model": "zipformer-20m", "transcript": "ASE ABILITY I SAY", "moves": [], "commands": [], "latency_ms": 21.13, "rtf": 0.2476, "timestamp": "2026-12-18T13:48:18.108752+00:00"}
+{"model": "zipformer-20m", "transcript": "IS A BETAS", "moves": [], "commands": [], "latency_ms": 21.35, "rtf": 0.2503, "timestamp": "2026-12-18T13:48:19.988737+00:00"}
+{"model": "zipformer-20m", "transcript": "IT WILL BE SET OF BOTH A RUFF", "moves": [], "commands": [], "latency_ms": 21.49, "rtf": 0.2519, "timestamp": "2026-12-18T13:48:38.249795+00:00"}
+{"model": "zipformer-20m", "transcript": "A", "moves": [], "commands": [], "latency_ms": 23.35, "rtf": 0.2737, "timestamp": "2026-12-18T13:48:43.420824+00:00"}
+{"model": "zipformer-20m", "transcript": "HERDY WANTED A VISIBLE", "moves": [], "commands": [], "latency_ms": 22.98, "rtf": 0.2694, "timestamp": "2026-12-18T13:48:47.260359+00:00"}
+{"model": "zipformer-20m", "transcript": "A FEAR TO SEE GOCOLORBIKU RUBICUB MATATURMUS BISON TAPICO RUBI CRYPTURBO PROBIA FINDING WILL BELONG WHAT THIS ABRETA SUPPECHING A", "moves": [], "commands": [], "latency_ms": 21.08, "rtf": 0.2471, "timestamp": "2026-12-18T13:49:06.500268+00:00"}
+{"model": "zipformer-20m", "transcript": "GA", "moves": [], "commands": [], "latency_ms": 23.46, "rtf": 0.275, "timestamp": "2026-12-18T13:49:07.531817+00:00"}
+{"model": "zipformer-20m", "transcript": "PA A PINE GITAME RUBICU GIG DE ABA SARA", "moves": [], "commands": [], "latency_ms": 22.86, "rtf": 0.268, "timestamp": "2026-12-18T13:49:12.650735+00:00"}
+{"model": "zipformer-20m", "transcript": "NO APROMINE", "moves": [], "commands": [], "latency_ms": 23.41, "rtf": 0.2744, "timestamp": "2026-12-18T13:49:14.531399+00:00"}
+{"model": "zipformer-20m", "transcript": "TO TARA", "moves": [], "commands": [], "latency_ms": 21.79, "rtf": 0.2554, "timestamp": "2026-12-18T13:49:18.370851+00:00"}
+{"model": "zipformer-20m", "transcript": "HE HAD THE BIG EYE AT RUBIQUE", "moves": [], "commands": [], "latency_ms": 23.53, "rtf": 0.2758, "timestamp": "2026-12-18T13:49:23.832188+00:00"}
+{"model": "zipformer-20m", "transcript": "TARA", "moves": [], "commands": [], "latency_ms": 20.6, "rtf": 0.2415, "timestamp": "2026-12-18T13:49:26.987948+00:00"}
+{"model": "zipformer-20m", "transcript": "COLOTA TORTU DIALOBI APAYA COLA TATUR CUR", "moves": [], "commands": [], "latency_ms": 22.01, "rtf": 0.258, "timestamp": "2026-12-18T13:49:35.350010+00:00"}
+{"model": "zipformer-20m", "transcript": "MONOT GOLD VIBARG WAS SOLIDA BE SA", "moves": [], "commands": [], "latency_ms": 21.5, "rtf": 0.252, "timestamp": "2026-12-18T13:49:38.259486+00:00"}
+{"model": "zipformer-20m", "transcript": "LO LAW IN YOU DO", "moves": [], "commands": [], "latency_ms": 21.75, "rtf": 0.255, "timestamp": "2026-12-18T13:49:40.819751+00:00"}
+{"model": "zipformer-20m", "transcript": "ADAS ADA SENSE COMPETITIVELY", "moves": [], "commands": [], "latency_ms": 21.7, "rtf": 0.2543, "timestamp": "2026-12-18T13:49:43.979476+00:00"}
+{"model": "zipformer-20m", "transcript": "HOLY SHIT", "moves": [], "commands": [], "latency_ms": 27.85, "rtf": 0.3265, "timestamp": "2026-12-18T13:49:51.335595+00:00"}
+{"model": "zipformer-20m", "transcript": "BRO", "moves": [], "commands": [], "latency_ms": 21.35, "rtf": 0.2502, "timestamp": "2026-12-18T13:50:05.779803+00:00"}
+{"model": "zipformer-20m", "transcript": "ELL LET STREAM GONNATHAN ILL", "moves": [], "commands": [], "latency_ms": 26.38, "rtf": 0.3092, "timestamp": "2026-12-18T13:50:09.024464+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT RIGHT LEFT UP DOWN", "moves": ["D"], "commands": [], "latency_ms": 23.49, "rtf": 0.2753, "timestamp": "2026-12-18T13:50:21.822078+00:00"}
+{"model": "zipformer-20m", "transcript": "HERE", "moves": [], "commands": [], "latency_ms": 20.03, "rtf": 0.2348, "timestamp": "2026-12-18T13:50:27.538640+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT THEN GO LEFT", "moves": ["L"], "commands": [], "latency_ms": 20.25, "rtf": 0.2373, "timestamp": "2026-12-18T13:50:30.778464+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE UP", "moves": ["U"], "commands": [], "latency_ms": 19.4, "rtf": 0.2274, "timestamp": "2026-12-18T13:50:32.397806+00:00"}
+{"model": "zipformer-20m", "transcript": "PRIME AS WELL BE SURE", "moves": [], "commands": [], "latency_ms": 28.05, "rtf": 0.3288, "timestamp": "2026-12-18T13:50:35.226172+00:00"}
+{"model": "zipformer-20m", "transcript": "PRIME", "moves": [], "commands": [], "latency_ms": 22.38, "rtf": 0.2623, "timestamp": "2026-12-18T13:50:38.120673+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT PRIME", "moves": [], "commands": [], "latency_ms": 21.87, "rtf": 0.2563, "timestamp": "2026-12-18T13:50:40.709404+00:00"}
+{"model": "zipformer-20m", "transcript": "E", "moves": [], "commands": [], "latency_ms": 24.16, "rtf": 0.2832, "timestamp": "2026-12-18T13:50:42.932156+00:00"}
+{"model": "zipformer-20m", "transcript": "BLA MISBRUM MISERABLE MISER MS", "moves": [], "commands": [], "latency_ms": 23.93, "rtf": 0.2805, "timestamp": "2026-12-18T13:50:45.832614+00:00"}
+{"model": "zipformer-20m", "transcript": "HA", "moves": [], "commands": [], "latency_ms": 25.18, "rtf": 0.2952, "timestamp": "2026-12-18T13:50:50.013091+00:00"}
+{"model": "zipformer-20m", "transcript": "BAGANOVA", "moves": [], "commands": [], "latency_ms": 22.66, "rtf": 0.2656, "timestamp": "2026-12-18T13:50:54.190712+00:00"}
+{"model": "zipformer-20m", "transcript": "RAPOI", "moves": [], "commands": [], "latency_ms": 22.64, "rtf": 0.2654, "timestamp": "2026-12-18T13:51:05.720922+00:00"}
+{"model": "zipformer-20m", "transcript": "YOU MIGHT A LITTLE BOCANGINI RAVA", "moves": [], "commands": [], "latency_ms": 22.61, "rtf": 0.265, "timestamp": "2026-12-18T13:51:10.500443+00:00"}
+{"model": "zipformer-20m", "transcript": "COLOTERARIA THE ARABICO APAYA", "moves": [], "commands": [], "latency_ms": 22.26, "rtf": 0.2609, "timestamp": "2026-12-18T13:51:43.810013+00:00"}
+{"model": "zipformer-20m", "transcript": "AH", "moves": [], "commands": [], "latency_ms": 22.0, "rtf": 0.2579, "timestamp": "2026-12-18T13:51:45.089690+00:00"}
+{"model": "zipformer-20m", "transcript": "YES IT A GEMA DE GITO SARA GEV IN GENERAL", "moves": [], "commands": [], "latency_ms": 22.4, "rtf": 0.2625, "timestamp": "2026-12-18T13:51:48.310262+00:00"}
+{"model": "zipformer-20m", "transcript": "COLORU BICON AMOBILLO", "moves": [], "commands": [], "latency_ms": 21.26, "rtf": 0.2492, "timestamp": "2026-12-18T13:51:53.768715+00:00"}
+{"model": "zipformer-20m", "transcript": "SABARA'S BRAS BRANA RUSI CATAGUA", "moves": [], "commands": [], "latency_ms": 20.62, "rtf": 0.2417, "timestamp": "2026-12-18T13:51:57.948754+00:00"}
+{"model": "zipformer-20m", "transcript": "IS I AM CONTINGENTO", "moves": [], "commands": [], "latency_ms": 20.79, "rtf": 0.2437, "timestamp": "2026-12-18T13:52:00.169439+00:00"}
+{"model": "zipformer-20m", "transcript": "A GATAGUA MODELL EDUONGA TO MAN SPEECHERONGA LO LU", "moves": [], "commands": [], "latency_ms": 21.47, "rtf": 0.2517, "timestamp": "2026-12-18T13:52:05.990111+00:00"}
+{"model": "zipformer-20m", "transcript": "KAYA GAME GIM KINNES BRANGAGABUNA", "moves": [], "commands": [], "latency_ms": 21.36, "rtf": 0.2503, "timestamp": "2026-12-18T13:52:09.829527+00:00"}
+{"model": "zipformer-20m", "transcript": "YES THE SEBAGUAPAGIDDO", "moves": [], "commands": [], "latency_ms": 21.67, "rtf": 0.254, "timestamp": "2026-12-18T13:52:16.829863+00:00"}
+{"model": "zipformer-20m", "transcript": "YEAH", "moves": [], "commands": [], "latency_ms": 21.69, "rtf": 0.2542, "timestamp": "2026-12-18T13:52:26.129011+00:00"}
+{"model": "zipformer-20m", "transcript": "THE", "moves": [], "commands": [], "latency_ms": 21.93, "rtf": 0.257, "timestamp": "2026-12-18T13:53:38.860030+00:00"}
+{"model": "zipformer-20m", "transcript": "EH", "moves": [], "commands": [], "latency_ms": 21.63, "rtf": 0.2536, "timestamp": "2026-12-18T13:53:57.778876+00:00"}
+{"model": "zipformer-20m", "transcript": "THE", "moves": [], "commands": [], "latency_ms": 22.35, "rtf": 0.2619, "timestamp": "2026-12-18T13:53:58.720409+00:00"}
+{"model": "zipformer-20m", "transcript": "SIP SIP", "moves": [], "commands": [], "latency_ms": 31.01, "rtf": 0.3635, "timestamp": "2026-12-18T13:54:01.628812+00:00"}
+{"model": "zipformer-20m", "transcript": "LODO THE UPPER", "moves": [], "commands": [], "latency_ms": 24.46, "rtf": 0.2868, "timestamp": "2026-12-18T13:54:04.202877+00:00"}
+{"model": "zipformer-20m", "transcript": "A", "moves": [], "commands": [], "latency_ms": 22.48, "rtf": 0.2635, "timestamp": "2026-12-18T13:54:07.120882+00:00"}
+{"model": "zipformer-20m", "transcript": "RUBIK SWEET OUT HEADS", "moves": [], "commands": [], "latency_ms": 20.98, "rtf": 0.2459, "timestamp": "2026-12-18T13:54:16.078622+00:00"}
+{"model": "zipformer-20m", "transcript": "WHEN ARANUMOIC", "moves": [], "commands": [], "latency_ms": 23.17, "rtf": 0.2716, "timestamp": "2026-12-18T13:54:34.960721+00:00"}
+{"model": "zipformer-20m", "transcript": "BILLY BILLY PINNY PETER PITY I GUESS YOU", "moves": [], "commands": [], "latency_ms": 21.9, "rtf": 0.2568, "timestamp": "2026-12-18T13:54:40.710220+00:00"}
+{"model": "zipformer-20m", "transcript": "I CAN SEE YOU I CASU PILLIHAN I GUPIDLY HAN", "moves": [], "commands": [], "latency_ms": 23.29, "rtf": 0.273, "timestamp": "2026-12-18T13:54:44.941310+00:00"}
+{"model": "zipformer-20m", "transcript": "AH I CASUPERIHAN", "moves": [], "commands": [], "latency_ms": 21.61, "rtf": 0.2533, "timestamp": "2026-12-18T13:54:49.120575+00:00"}
+{"model": "zipformer-20m", "transcript": "GUA GO UPSIDE I CAN SUPERIHAN", "moves": [], "commands": [], "latency_ms": 25.8, "rtf": 0.3024, "timestamp": "2026-12-18T13:54:57.193113+00:00"}
+{"model": "zipformer-20m", "transcript": "OK", "moves": [], "commands": [], "latency_ms": 22.0, "rtf": 0.2579, "timestamp": "2026-12-18T13:55:07.770066+00:00"}
+{"model": "zipformer-20m", "transcript": "I CASS YOU PLEHANNA CASSIVERIHAN", "moves": [], "commands": [], "latency_ms": 20.68, "rtf": 0.2424, "timestamp": "2026-12-18T13:55:31.098198+00:00"}
+{"model": "zipformer-20m", "transcript": "MARICANO", "moves": [], "commands": [], "latency_ms": 26.99, "rtf": 0.3163, "timestamp": "2026-12-18T13:57:13.465052+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT PRIME", "moves": [], "commands": [], "latency_ms": 17.18, "rtf": 0.2013, "timestamp": "2026-12-18T13:59:27.093622+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT THEN ROTATE UP", "moves": ["U"], "commands": [], "latency_ms": 23.13, "rtf": 0.2711, "timestamp": "2026-12-18T13:59:35.380795+00:00"}
+{"model": "zipformer-20m", "transcript": "SCRAMBLE", "moves": [], "commands": [], "latency_ms": 17.27, "rtf": 0.2024, "timestamp": "2026-12-18T13:59:40.486712+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT", "moves": ["R"], "commands": [], "latency_ms": 20.12, "rtf": 0.2358, "timestamp": "2026-12-18T13:59:47.859521+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT", "moves": ["R"], "commands": [], "latency_ms": 20.15, "rtf": 0.2361, "timestamp": "2026-12-18T13:59:50.158992+00:00"}
+{"model": "zipformer-20m", "transcript": "NOW ROTATE RIGHT ROTATE LEFT", "moves": ["L"], "commands": [], "latency_ms": 17.83, "rtf": 0.209, "timestamp": "2026-12-18T13:59:54.038260+00:00"}
+{"model": "zipformer-20m", "transcript": "UP PRIME", "moves": [], "commands": [], "latency_ms": 17.95, "rtf": 0.2104, "timestamp": "2026-12-18T13:59:56.257355+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE TWICE", "moves": [], "commands": [], "latency_ms": 18.16, "rtf": 0.2128, "timestamp": "2026-12-18T14:00:03.247153+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT TWICE", "moves": [], "commands": [], "latency_ms": 17.61, "rtf": 0.2065, "timestamp": "2026-12-18T14:00:07.777100+00:00"}
+{"model": "zipformer-20m", "transcript": "OUTRAGE", "moves": [], "commands": [], "latency_ms": 20.17, "rtf": 0.2365, "timestamp": "2026-12-18T14:00:11.959319+00:00"}
+{"model": "zipformer-20m", "transcript": "PROTE COUNTERCLOCKWISE THEN TURNED TOP COUNTER CLOCKWISE AND TURNED FRONT COUNTERCLOCKWISE", "moves": [], "commands": [], "latency_ms": 21.72, "rtf": 0.2546, "timestamp": "2026-12-18T14:22:49.075015+00:00"}
+{"model": "zipformer-20m", "transcript": "LET US GOT THIS WITH AH", "moves": [], "commands": [], "latency_ms": 20.21, "rtf": 0.2369, "timestamp": "2026-12-18T14:22:59.054811+00:00"}
+{"model": "zipformer-20m", "transcript": "STARTIMER", "moves": [], "commands": [], "latency_ms": 17.09, "rtf": 0.2004, "timestamp": "2026-12-18T14:23:05.452482+00:00"}
+{"model": "zipformer-20m", "transcript": "RISETIMER", "moves": [], "commands": [], "latency_ms": 19.72, "rtf": 0.2311, "timestamp": "2026-12-18T14:23:08.606104+00:00"}
+{"model": "zipformer-20m", "transcript": "Y SAID TIMER", "moves": [], "commands": [], "latency_ms": 17.72, "rtf": 0.2077, "timestamp": "2026-12-18T14:23:14.064643+00:00"}
+{"model": "zipformer-20m", "transcript": "RESET TIMER", "moves": [], "commands": [], "latency_ms": 20.05, "rtf": 0.235, "timestamp": "2026-12-18T14:23:17.226314+00:00"}
+{"model": "zipformer-20m", "transcript": "RECEPT", "moves": [], "commands": [], "latency_ms": 17.54, "rtf": 0.2056, "timestamp": "2026-12-18T14:23:23.024650+00:00"}
+{"model": "zipformer-20m", "transcript": "RESET", "moves": [], "commands": [], "latency_ms": 20.26, "rtf": 0.2375, "timestamp": "2026-12-18T14:23:25.247789+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT CLOCKWISE THEN TURN TOP CLOCKWISE AND THEN ROTATE RIGHT COUNTER CLOCKWISE FOLLOWED BY TOP COUNTER CLOCKWISE", "moves": [], "commands": [], "latency_ms": 20.73, "rtf": 0.2429, "timestamp": "2026-12-18T14:23:47.357131+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT CLOCKWISE", "moves": [], "commands": [], "latency_ms": 21.38, "rtf": 0.2506, "timestamp": "2026-12-18T14:23:57.938456+00:00"}
+{"model": "zipformer-20m", "transcript": "STOP TIMER", "moves": [], "commands": [], "latency_ms": 21.4, "rtf": 0.2509, "timestamp": "2026-12-18T14:24:04.938036+00:00"}
+{"model": "zipformer-20m", "transcript": "RISA TIMER", "moves": [], "commands": [], "latency_ms": 23.49, "rtf": 0.2753, "timestamp": "2026-12-18T14:24:07.499967+00:00"}
+{"model": "zipformer-20m", "transcript": "FOR BO WET CAM FOR WHAT", "moves": [], "commands": [], "latency_ms": 23.31, "rtf": 0.2732, "timestamp": "2026-12-18T14:24:58.008858+00:00"}
+{"model": "zipformer-20m", "transcript": "AH", "moves": [], "commands": [], "latency_ms": 22.91, "rtf": 0.2685, "timestamp": "2026-12-18T14:25:01.894065+00:00"}
+{"model": "zipformer-20m", "transcript": "BODY BURNING BUT I DON'T KNOW WHAT PIMPER", "moves": [], "commands": [], "latency_ms": 24.35, "rtf": 0.2854, "timestamp": "2026-12-18T14:25:07.288991+00:00"}
+{"model": "zipformer-20m", "transcript": "A", "moves": [], "commands": [], "latency_ms": 22.67, "rtf": 0.2657, "timestamp": "2026-12-18T14:25:18.109852+00:00"}
+{"model": "zipformer-20m", "transcript": "BA", "moves": [], "commands": [], "latency_ms": 24.95, "rtf": 0.2924, "timestamp": "2026-12-18T14:25:20.603737+00:00"}
+{"model": "zipformer-20m", "transcript": "B", "moves": [], "commands": [], "latency_ms": 31.47, "rtf": 0.3689, "timestamp": "2026-12-18T14:25:22.573630+00:00"}
+{"model": "zipformer-20m", "transcript": "YEAH LUBI WARM", "moves": [], "commands": [], "latency_ms": 23.19, "rtf": 0.2719, "timestamp": "2026-12-18T14:25:30.959277+00:00"}
+{"model": "zipformer-20m", "transcript": "FOR WHATNESS CAN", "moves": [], "commands": [], "latency_ms": 23.47, "rtf": 0.275, "timestamp": "2026-12-18T14:25:33.822012+00:00"}
+{"model": "zipformer-20m", "transcript": "WOW", "moves": [], "commands": [], "latency_ms": 22.24, "rtf": 0.2607, "timestamp": "2026-12-18T14:25:52.518759+00:00"}
+{"model": "zipformer-20m", "transcript": "ARE YOU READY FOR GREATNESS", "moves": [], "commands": [], "latency_ms": 21.6, "rtf": 0.2532, "timestamp": "2026-12-18T14:26:27.974622+00:00"}
+{"model": "zipformer-20m", "transcript": "A", "moves": [], "commands": [], "latency_ms": 30.15, "rtf": 0.3534, "timestamp": "2026-12-18T14:26:38.786918+00:00"}
+{"model": "zipformer-20m", "transcript": "TAPEE LOPEE", "moves": [], "commands": [], "latency_ms": 20.53, "rtf": 0.2406, "timestamp": "2026-12-18T14:26:41.347405+00:00"}
+{"model": "zipformer-20m", "transcript": "ER", "moves": [], "commands": [], "latency_ms": 21.46, "rtf": 0.2515, "timestamp": "2026-12-18T14:26:43.269495+00:00"}
+{"model": "zipformer-20m", "transcript": "HE WHO HE WHO", "moves": [], "commands": [], "latency_ms": 22.85, "rtf": 0.2679, "timestamp": "2026-12-18T14:26:48.801376+00:00"}
+{"model": "zipformer-20m", "transcript": "AND", "moves": [], "commands": [], "latency_ms": 22.05, "rtf": 0.2584, "timestamp": "2026-12-18T14:27:00.989911+00:00"}
+{"model": "zipformer-20m", "transcript": "THE PLUGAE JUGATURE GALIA SPOILER BE", "moves": [], "commands": [], "latency_ms": 19.99, "rtf": 0.2343, "timestamp": "2026-12-18T14:27:08.326816+00:00"}
+{"model": "zipformer-20m", "transcript": "DAN", "moves": [], "commands": [], "latency_ms": 22.16, "rtf": 0.2597, "timestamp": "2026-12-18T14:27:09.609020+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT", "moves": ["R"], "commands": [], "latency_ms": 20.09, "rtf": 0.2355, "timestamp": "2026-12-18T14:30:04.904584+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT PRIME", "moves": ["R'"], "commands": [], "latency_ms": 19.82, "rtf": 0.2324, "timestamp": "2026-12-18T14:30:11.305233+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATERATE", "moves": [], "commands": [], "latency_ms": 20.69, "rtf": 0.2425, "timestamp": "2026-12-18T14:30:19.667157+00:00"}
+{"model": "zipformer-20m", "transcript": "ROTATE RIGHT", "moves": ["R"], "commands": [], "latency_ms": 19.49, "rtf": 0.2284, "timestamp": "2026-12-18T14:30:24.106666+00:00"}
+{"model": "zipformer-20m", "transcript": "RISA TIMER", "moves": [], "commands": [], "latency_ms": 18.11, "rtf": 0.2123, "timestamp": "2026-12-18T14:30:30.166083+00:00"}
+{"model": "zipformer-20m", "transcript": "RESET TIMER", "moves": [], "commands": ["RESET_TIMER"], "latency_ms": 18.53, "rtf": 0.2172, "timestamp": "2026-12-18T14:30:34.337295+00:00"}
+{"model": "zipformer-base", "transcript": "T", "moves": [], "commands": [], "latency_ms": 10.49, "rtf": 0.123, "timestamp": "2026-12-18T14:34:56.215796+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP FROM", "moves": ["U"], "commands": [], "latency_ms": 9.08, "rtf": 0.1064, "timestamp": "2026-12-18T14:35:00.054895+00:00"}
+{"model": "zipformer-base", "transcript": "T", "moves": [], "commands": [], "latency_ms": 9.8, "rtf": 0.1149, "timestamp": "2026-12-18T14:35:20.428451+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 9.83, "rtf": 0.1152, "timestamp": "2026-12-18T14:35:24.619195+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 9.65, "rtf": 0.1131, "timestamp": "2026-12-18T14:35:29.050198+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 8.89, "rtf": 0.1042, "timestamp": "2026-12-18T14:35:34.169642+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT RIGHT UPRIAM", "moves": ["R"], "commands": [], "latency_ms": 10.19, "rtf": 0.1194, "timestamp": "2026-12-18T14:35:39.631664+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 10.09, "rtf": 0.1183, "timestamp": "2026-12-18T14:35:45.683941+00:00"}
+{"model": "zipformer-base", "transcript": "UP TO FRONT RAB PRIDE DOWN", "moves": ["D"], "commands": [], "latency_ms": 9.82, "rtf": 0.1151, "timestamp": "2026-12-18T14:35:51.492775+00:00"}
+{"model": "zipformer-base", "transcript": "T", "moves": [], "commands": [], "latency_ms": 10.56, "rtf": 0.1238, "timestamp": "2026-12-18T14:36:03.795402+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT", "moves": ["R"], "commands": [], "latency_ms": 8.63, "rtf": 0.1011, "timestamp": "2026-12-18T14:36:05.673661+00:00"}
+{"model": "zipformer-base", "transcript": "UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 10.47, "rtf": 0.1228, "timestamp": "2026-12-18T14:36:07.635865+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 10.28, "rtf": 0.1205, "timestamp": "2026-12-18T14:36:18.137756+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 9.67, "rtf": 0.1133, "timestamp": "2026-12-18T14:36:26.148758+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 9.72, "rtf": 0.1139, "timestamp": "2026-12-18T14:36:32.548439+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT RIGHT UPRIAM", "moves": ["R"], "commands": [], "latency_ms": 9.15, "rtf": 0.1072, "timestamp": "2026-12-18T14:36:38.357881+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT", "moves": ["L"], "commands": [], "latency_ms": 8.75, "rtf": 0.1025, "timestamp": "2026-12-18T14:36:43.728180+00:00"}
+{"model": "zipformer-base", "transcript": "PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 12.2, "rtf": 0.143, "timestamp": "2026-12-18T14:36:46.291389+00:00"}
+{"model": "zipformer-base", "transcript": "T", "moves": [], "commands": [], "latency_ms": 8.64, "rtf": 0.1013, "timestamp": "2026-12-18T14:37:26.274934+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 9.9, "rtf": 0.1161, "timestamp": "2026-12-18T14:37:29.766758+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 10.99, "rtf": 0.1288, "timestamp": "2026-12-18T14:37:33.958739+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 8.95, "rtf": 0.1049, "timestamp": "2026-12-18T14:37:38.386981+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT RIGHT UP PRIME", "moves": ["U'"], "commands": [], "latency_ms": 11.28, "rtf": 0.1322, "timestamp": "2026-12-18T14:37:47.690644+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 9.35, "rtf": 0.1096, "timestamp": "2026-12-18T14:37:52.460844+00:00"}
+{"model": "zipformer-base", "transcript": "UP TO FRONT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 9.66, "rtf": 0.1132, "timestamp": "2026-12-18T14:37:57.580586+00:00"}
+{"model": "zipformer-base", "transcript": "BACK RIGHT TO LEFT PRIME", "moves": ["L'"], "commands": [], "latency_ms": 9.09, "rtf": 0.1065, "timestamp": "2026-12-18T14:38:10.730815+00:00"}
+{"model": "zipformer-base", "transcript": "DOWN PRIME FRONT DO BACK", "moves": ["B"], "commands": [], "latency_ms": 10.19, "rtf": 0.1195, "timestamp": "2026-12-18T14:38:18.421851+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT TWO UP PRIME FRONT TO", "moves": ["F2"], "commands": [], "latency_ms": 10.58, "rtf": 0.124, "timestamp": "2026-12-18T14:38:24.821846+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT TWO DOWN TWO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 9.12, "rtf": 0.1069, "timestamp": "2026-12-18T14:38:31.560823+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT BRIBE UP RIGHT TO", "moves": ["R2"], "commands": [], "latency_ms": 10.45, "rtf": 0.1225, "timestamp": "2026-12-18T14:38:37.282015+00:00"}
+{"model": "zipformer-base", "transcript": "BACK TO LEFT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 9.47, "rtf": 0.1109, "timestamp": "2026-12-18T14:38:42.740716+00:00"}
+{"model": "zipformer-base", "transcript": "UPRIGHT PRIME DOWN TOO", "moves": ["D2"], "commands": [], "latency_ms": 9.53, "rtf": 0.1117, "timestamp": "2026-12-18T14:38:48.800697+00:00"}
+{"model": "zipformer-base", "transcript": "FROWN BACK PRIME LEFT TOO", "moves": ["L2"], "commands": [], "latency_ms": 9.53, "rtf": 0.1118, "timestamp": "2026-12-18T14:38:55.881417+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT PRIME FRONT PRIME UP PRIME", "moves": ["U'"], "commands": [], "latency_ms": 10.02, "rtf": 0.1175, "timestamp": "2026-12-18T14:39:02.630697+00:00"}
+{"model": "zipformer-base", "transcript": "DOWN TWO BACK TO UP TO", "moves": ["U2"], "commands": [], "latency_ms": 9.92, "rtf": 0.1163, "timestamp": "2026-12-18T14:39:11.871141+00:00"}
+{"model": "zipformer-base", "transcript": "SCRAMBLE RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 10.45, "rtf": 0.1225, "timestamp": "2026-12-18T14:39:16.991453+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT RIGHT AND DO", "moves": [], "commands": [], "latency_ms": 12.08, "rtf": 0.1416, "timestamp": "2026-12-18T14:39:23.733230+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT PRIME UP TO STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 10.13, "rtf": 0.1187, "timestamp": "2026-12-18T14:39:30.132096+00:00"}
+{"model": "zipformer-base", "transcript": "RAY SAT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 11.02, "rtf": 0.1291, "timestamp": "2026-12-18T14:39:36.882218+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 22.65, "rtf": 0.2655, "timestamp": "2026-12-18T14:40:12.352376+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 18.53, "rtf": 0.2172, "timestamp": "2026-12-18T14:40:15.848737+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 19.69, "rtf": 0.2308, "timestamp": "2026-12-18T14:40:20.970568+00:00"}
+{"model": "zipformer-20m", "transcript": "FRONT RIGHT UPRIGHT", "moves": ["R"], "commands": [], "latency_ms": 19.12, "rtf": 0.2241, "timestamp": "2026-12-18T14:40:25.750772+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT", "moves": ["L"], "commands": [], "latency_ms": 19.91, "rtf": 0.2333, "timestamp": "2026-12-18T14:40:30.272100+00:00"}
+{"model": "zipformer-20m", "transcript": "PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 19.65, "rtf": 0.2303, "timestamp": "2026-12-18T14:40:32.492179+00:00"}
+{"model": "zipformer-20m", "transcript": "UP", "moves": ["U"], "commands": [], "latency_ms": 18.13, "rtf": 0.2125, "timestamp": "2026-12-18T14:40:37.262074+00:00"}
+{"model": "zipformer-20m", "transcript": "TO FRONT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 20.03, "rtf": 0.2348, "timestamp": "2026-12-18T14:40:39.483497+00:00"}
+{"model": "zipformer-20m", "transcript": "BACK RIGHT TO LEFT PRIME", "moves": ["L'"], "commands": [], "latency_ms": 18.03, "rtf": 0.2113, "timestamp": "2026-12-18T14:40:48.441797+00:00"}
+{"model": "zipformer-20m", "transcript": "DOWN PRIME FRONTO BACK", "moves": ["B"], "commands": [], "latency_ms": 19.83, "rtf": 0.2324, "timestamp": "2026-12-18T14:40:53.904364+00:00"}
+{"model": "zipformer-20m", "transcript": "TO UP PRIME FRONT TO", "moves": ["F2"], "commands": [], "latency_ms": 18.5, "rtf": 0.2168, "timestamp": "2026-12-18T14:40:59.972115+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT", "moves": ["L"], "commands": [], "latency_ms": 19.29, "rtf": 0.2261, "timestamp": "2026-12-18T14:41:06.113450+00:00"}
+{"model": "zipformer-20m", "transcript": "TO DOWN", "moves": ["D"], "commands": [], "latency_ms": 20.86, "rtf": 0.2445, "timestamp": "2026-12-18T14:41:07.394729+00:00"}
+{"model": "zipformer-20m", "transcript": "TWO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 23.28, "rtf": 0.2729, "timestamp": "2026-12-18T14:41:08.937118+00:00"}
+{"model": "zipformer-20m", "transcript": "FRONT PRIME UPRIGHT TWO", "moves": [], "commands": [], "latency_ms": 18.28, "rtf": 0.2143, "timestamp": "2026-12-18T14:41:16.011293+00:00"}
+{"model": "zipformer-20m", "transcript": "BACK TO LEFT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 20.18, "rtf": 0.2366, "timestamp": "2026-12-18T14:41:22.413168+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT PRIME DOWN TO", "moves": ["D2"], "commands": [], "latency_ms": 19.57, "rtf": 0.2294, "timestamp": "2026-12-18T14:41:28.222832+00:00"}
+{"model": "zipformer-20m", "transcript": "FRONBECK PRIME LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 20.0, "rtf": 0.2344, "timestamp": "2026-12-18T14:41:35.913392+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE PRIME", "moves": [], "commands": [], "latency_ms": 19.29, "rtf": 0.2262, "timestamp": "2026-12-18T14:41:40.693211+00:00"}
+{"model": "zipformer-20m", "transcript": "FROM PRIME A PRIME", "moves": [], "commands": [], "latency_ms": 21.17, "rtf": 0.2482, "timestamp": "2026-12-18T14:41:42.905506+00:00"}
+{"model": "zipformer-20m", "transcript": "DOWN", "moves": ["D"], "commands": [], "latency_ms": 22.69, "rtf": 0.266, "timestamp": "2026-12-18T14:41:47.436127+00:00"}
+{"model": "zipformer-20m", "transcript": "TO BACK", "moves": ["B"], "commands": [], "latency_ms": 20.12, "rtf": 0.2358, "timestamp": "2026-12-18T14:41:48.713763+00:00"}
+{"model": "zipformer-20m", "transcript": "TO UP TWO", "moves": ["U2"], "commands": [], "latency_ms": 18.47, "rtf": 0.2165, "timestamp": "2026-12-18T14:41:50.242207+00:00"}
+{"model": "zipformer-20m", "transcript": "SCRAMBLE RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 21.19, "rtf": 0.2483, "timestamp": "2026-12-18T14:41:55.364493+00:00"}
+{"model": "zipformer-20m", "transcript": "FRONT RIGHT UNDO", "moves": ["R"], "commands": ["UNDO"], "latency_ms": 23.39, "rtf": 0.2742, "timestamp": "2026-12-18T14:42:00.487174+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE PRIME UP TO STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 21.62, "rtf": 0.2535, "timestamp": "2026-12-18T14:42:06.634938+00:00"}
+{"model": "zipformer-20m", "transcript": "RESET BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 17.26, "rtf": 0.2023, "timestamp": "2026-12-18T14:42:12.011431+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 20.22, "rtf": 0.237, "timestamp": "2026-12-18T14:42:59.443230+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 20.88, "rtf": 0.2448, "timestamp": "2026-12-18T14:43:02.944460+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT UP RIGHT PRIME", "moves": ["R'"], "commands": [], "latency_ms": 21.03, "rtf": 0.2465, "timestamp": "2026-12-18T14:43:07.725393+00:00"}
+{"model": "zipformer-v2", "transcript": "FRONT RIGHT UP PRIME", "moves": ["U'"], "commands": [], "latency_ms": 23.21, "rtf": 0.272, "timestamp": "2026-12-18T14:43:12.589551+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT PRIME UP TO", "moves": ["U2"], "commands": [], "latency_ms": 22.96, "rtf": 0.2691, "timestamp": "2026-12-18T14:43:17.958290+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT", "moves": ["R"], "commands": [], "latency_ms": 22.49, "rtf": 0.2636, "timestamp": "2026-12-18T14:43:18.988098+00:00"}
+{"model": "zipformer-v2", "transcript": "UP TO", "moves": ["U2"], "commands": [], "latency_ms": 32.55, "rtf": 0.3816, "timestamp": "2026-12-18T14:43:24.720231+00:00"}
+{"model": "zipformer-v2", "transcript": "FRON PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 24.96, "rtf": 0.2926, "timestamp": "2026-12-18T14:43:26.670954+00:00"}
+{"model": "zipformer-v2", "transcript": "BACK RIGHT TO LEFT PRIME", "moves": ["L'"], "commands": [], "latency_ms": 21.76, "rtf": 0.2551, "timestamp": "2026-12-18T14:43:33.667323+00:00"}
+{"model": "zipformer-v2", "transcript": "DOWN PRIME", "moves": ["D'"], "commands": [], "latency_ms": 24.13, "rtf": 0.2829, "timestamp": "2026-12-18T14:43:38.790930+00:00"}
+{"model": "zipformer-v2", "transcript": "FRONTI BAG", "moves": [], "commands": [], "latency_ms": 20.52, "rtf": 0.2405, "timestamp": "2026-12-18T14:43:41.006282+00:00"}
+{"model": "zipformer-v2", "transcript": "WRITE TOO", "moves": [], "commands": [], "latency_ms": 42.48, "rtf": 0.4979, "timestamp": "2026-12-18T14:43:47.433563+00:00"}
+{"model": "zipformer-v2", "transcript": "A PRIME FRONTI", "moves": [], "commands": [], "latency_ms": 20.87, "rtf": 0.2447, "timestamp": "2026-12-18T14:43:49.726282+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT TWO DOWN TWO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 20.82, "rtf": 0.2441, "timestamp": "2026-12-18T14:43:57.656341+00:00"}
+{"model": "zipformer-v2", "transcript": "FOR ON PRIME", "moves": [], "commands": [], "latency_ms": 20.79, "rtf": 0.2437, "timestamp": "2026-12-18T14:44:01.846157+00:00"}
+{"model": "zipformer-v2", "transcript": "UP RIGHT TO", "moves": ["R2"], "commands": [], "latency_ms": 22.33, "rtf": 0.2617, "timestamp": "2026-12-18T14:44:03.808224+00:00"}
+{"model": "zipformer-v2", "transcript": "BACK TO", "moves": ["B2"], "commands": [], "latency_ms": 20.5, "rtf": 0.2403, "timestamp": "2026-12-18T14:44:09.186697+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 21.47, "rtf": 0.2517, "timestamp": "2026-12-18T14:44:11.157736+00:00"}
+{"model": "zipformer-v2", "transcript": "UPRIGHT", "moves": [], "commands": [], "latency_ms": 23.58, "rtf": 0.2764, "timestamp": "2026-12-18T14:44:16.979380+00:00"}
+{"model": "zipformer-v2", "transcript": "PRIMED DOWN", "moves": ["D"], "commands": [], "latency_ms": 21.07, "rtf": 0.247, "timestamp": "2026-12-18T14:44:18.256329+00:00"}
+{"model": "zipformer-v2", "transcript": "TOO", "moves": [], "commands": [], "latency_ms": 21.69, "rtf": 0.2543, "timestamp": "2026-12-18T14:44:19.197276+00:00"}
+{"model": "zipformer-v2", "transcript": "FROM BACKBRIME LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 23.31, "rtf": 0.2732, "timestamp": "2026-12-18T14:44:26.539579+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT PRIME FRONT PRIME UPRIME", "moves": [], "commands": [], "latency_ms": 21.97, "rtf": 0.2575, "timestamp": "2026-12-18T14:44:34.917495+00:00"}
+{"model": "zipformer-v2", "transcript": "DOWN TOO BACK TWO UP TO", "moves": ["U2"], "commands": [], "latency_ms": 22.82, "rtf": 0.2675, "timestamp": "2026-12-18T14:44:42.847997+00:00"}
+{"model": "zipformer-v2", "transcript": "SCRAMBLE RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 21.89, "rtf": 0.2565, "timestamp": "2026-12-18T14:44:48.647583+00:00"}
+{"model": "zipformer-v2", "transcript": "FROND RIGHT AND LOU", "moves": [], "commands": [], "latency_ms": 20.88, "rtf": 0.2447, "timestamp": "2026-12-18T14:44:55.396162+00:00"}
+{"model": "zipformer-v2", "transcript": "WRITE PRIME ARE TWO STOP TIMER", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 21.64, "rtf": 0.2536, "timestamp": "2026-12-18T14:45:02.387462+00:00"}
+{"model": "zipformer-v2", "transcript": "RECEPT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 20.7, "rtf": 0.2427, "timestamp": "2026-12-18T14:45:08.196043+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 23.81, "rtf": 0.2791, "timestamp": "2026-12-18T14:45:22.587143+00:00"}
+{"model": "zipformer-v2", "transcript": "LAUGHED DOWN BEG", "moves": ["D"], "commands": [], "latency_ms": 20.8, "rtf": 0.2438, "timestamp": "2026-12-18T14:45:26.764701+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 22.11, "rtf": 0.2592, "timestamp": "2026-12-18T14:45:32.916773+00:00"}
+{"model": "zipformer-v2", "transcript": "FROND RIGHT UP PRIME", "moves": ["U'"], "commands": [], "latency_ms": 19.82, "rtf": 0.2324, "timestamp": "2026-12-18T14:45:38.295269+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 23.75, "rtf": 0.2784, "timestamp": "2026-12-18T14:45:44.440000+00:00"}
+{"model": "zipformer-v2", "transcript": "UP TO", "moves": ["U2"], "commands": [], "latency_ms": 20.67, "rtf": 0.2423, "timestamp": "2026-12-18T14:45:49.208280+00:00"}
+{"model": "zipformer-v2", "transcript": "FRONT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 27.37, "rtf": 0.3209, "timestamp": "2026-12-18T14:45:51.094620+00:00"}
+{"model": "zipformer-v2", "transcript": "BACK CRIED TWO LEFT PRIME", "moves": ["L'"], "commands": [], "latency_ms": 20.88, "rtf": 0.2447, "timestamp": "2026-12-18T14:45:58.509213+00:00"}
+{"model": "zipformer-v2", "transcript": "DOWN PRIME FRONT TO BACK", "moves": ["B"], "commands": [], "latency_ms": 24.01, "rtf": 0.2814, "timestamp": "2026-12-18T14:46:05.512576+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT TOO", "moves": ["R2"], "commands": [], "latency_ms": 21.84, "rtf": 0.256, "timestamp": "2026-12-18T14:46:09.349131+00:00"}
+{"model": "zipformer-v2", "transcript": "UP PRIME FRONT DO", "moves": ["F"], "commands": [], "latency_ms": 30.56, "rtf": 0.3582, "timestamp": "2026-12-18T14:46:11.918545+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT TWO DOWN TO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 20.78, "rtf": 0.2435, "timestamp": "2026-12-18T14:46:18.308598+00:00"}
+{"model": "zipformer-v2", "transcript": "FRON PRIME", "moves": [], "commands": [], "latency_ms": 25.44, "rtf": 0.2982, "timestamp": "2026-12-18T14:46:22.493600+00:00"}
+{"model": "zipformer-v2", "transcript": "UP", "moves": ["U"], "commands": [], "latency_ms": 21.93, "rtf": 0.2571, "timestamp": "2026-12-18T14:46:23.429110+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT TO", "moves": ["R2"], "commands": [], "latency_ms": 21.61, "rtf": 0.2533, "timestamp": "2026-12-18T14:46:24.708663+00:00"}
+{"model": "zipformer-v2", "transcript": "BACK TO LEFT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 23.21, "rtf": 0.272, "timestamp": "2026-12-18T14:46:31.120124+00:00"}
+{"model": "zipformer-v2", "transcript": "UPRIGHT", "moves": [], "commands": [], "latency_ms": 24.28, "rtf": 0.2846, "timestamp": "2026-12-18T14:46:34.612107+00:00"}
+{"model": "zipformer-v2", "transcript": "PRIMED OUT", "moves": [], "commands": [], "latency_ms": 21.11, "rtf": 0.2475, "timestamp": "2026-12-18T14:46:36.238614+00:00"}
+{"model": "zipformer-v2", "transcript": "TWO", "moves": [], "commands": [], "latency_ms": 20.88, "rtf": 0.2447, "timestamp": "2026-12-18T14:46:37.858943+00:00"}
+{"model": "zipformer-v2", "transcript": "FRAN BACK PRIME LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 21.49, "rtf": 0.2519, "timestamp": "2026-12-18T14:46:44.599202+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT PRIME FRON PRIME", "moves": [], "commands": [], "latency_ms": 22.84, "rtf": 0.2677, "timestamp": "2026-12-18T14:46:51.600904+00:00"}
+{"model": "zipformer-v2", "transcript": "A PRIME", "moves": [], "commands": [], "latency_ms": 21.33, "rtf": 0.25, "timestamp": "2026-12-18T14:46:52.879431+00:00"}
+{"model": "zipformer-v2", "transcript": "DOWN TOO BACK", "moves": ["B"], "commands": [], "latency_ms": 21.82, "rtf": 0.2557, "timestamp": "2026-12-18T14:46:58.678777+00:00"}
+{"model": "zipformer-v2", "transcript": "TWO UP TO", "moves": ["U2"], "commands": [], "latency_ms": 23.02, "rtf": 0.2698, "timestamp": "2026-12-18T14:47:00.560549+00:00"}
+{"model": "zipformer-v2", "transcript": "SCRAMBLE RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 23.05, "rtf": 0.2702, "timestamp": "2026-12-18T14:47:05.680550+00:00"}
+{"model": "zipformer-v2", "transcript": "FROND RIGHT AND DO", "moves": [], "commands": [], "latency_ms": 21.29, "rtf": 0.2496, "timestamp": "2026-12-18T14:47:10.538548+00:00"}
+{"model": "zipformer-v2", "transcript": "I PRIME", "moves": [], "commands": [], "latency_ms": 24.1, "rtf": 0.2825, "timestamp": "2026-12-18T14:47:14.641169+00:00"}
+{"model": "zipformer-v2", "transcript": "UP TO", "moves": ["U2"], "commands": [], "latency_ms": 20.78, "rtf": 0.2436, "timestamp": "2026-12-18T14:47:16.938145+00:00"}
+{"model": "zipformer-v2", "transcript": "STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 20.49, "rtf": 0.2401, "timestamp": "2026-12-18T14:47:18.477902+00:00"}
+{"model": "zipformer-v2", "transcript": "WE SAT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 23.92, "rtf": 0.2803, "timestamp": "2026-12-18T14:47:24.881404+00:00"}
+{"model": "zipformer-base", "transcript": "TON", "moves": [], "commands": [], "latency_ms": 9.32, "rtf": 0.1092, "timestamp": "2026-12-18T14:48:40.930318+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP FROM", "moves": ["U"], "commands": [], "latency_ms": 9.05, "rtf": 0.1061, "timestamp": "2026-12-18T14:48:46.050959+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 10.89, "rtf": 0.1277, "timestamp": "2026-12-18T14:48:50.833253+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP RIGHT PRIME", "moves": ["R'"], "commands": [], "latency_ms": 10.56, "rtf": 0.1238, "timestamp": "2026-12-18T14:48:56.293620+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT RIGHT UPRIGHT", "moves": ["R"], "commands": [], "latency_ms": 10.09, "rtf": 0.1183, "timestamp": "2026-12-18T14:49:02.104246+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT PRIME", "moves": ["L'"], "commands": [], "latency_ms": 9.06, "rtf": 0.1062, "timestamp": "2026-12-18T14:49:06.524040+00:00"}
+{"model": "zipformer-base", "transcript": "UP TO", "moves": ["U2"], "commands": [], "latency_ms": 10.5, "rtf": 0.1231, "timestamp": "2026-12-18T14:49:07.815776+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT", "moves": ["R"], "commands": [], "latency_ms": 11.22, "rtf": 0.1316, "timestamp": "2026-12-18T14:49:08.746714+00:00"}
+{"model": "zipformer-base", "transcript": "UP TO FRONT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 10.74, "rtf": 0.1258, "timestamp": "2026-12-18T14:49:16.196026+00:00"}
+{"model": "zipformer-base", "transcript": "BACK", "moves": ["B"], "commands": [], "latency_ms": 11.09, "rtf": 0.13, "timestamp": "2026-12-18T14:49:24.137397+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT TO", "moves": ["R2"], "commands": [], "latency_ms": 10.64, "rtf": 0.1247, "timestamp": "2026-12-18T14:49:25.416729+00:00"}
+{"model": "zipformer-base", "transcript": "LAUGHED PRIME", "moves": [], "commands": [], "latency_ms": 9.13, "rtf": 0.107, "timestamp": "2026-12-18T14:49:27.035177+00:00"}
+{"model": "zipformer-base", "transcript": "DOWN PRIME", "moves": ["D'"], "commands": [], "latency_ms": 10.78, "rtf": 0.1264, "timestamp": "2026-12-18T14:49:34.377427+00:00"}
+{"model": "zipformer-base", "transcript": "FRONTO BACK", "moves": ["B"], "commands": [], "latency_ms": 11.2, "rtf": 0.1312, "timestamp": "2026-12-18T14:49:36.346912+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT TO", "moves": ["R2"], "commands": [], "latency_ms": 9.63, "rtf": 0.1129, "timestamp": "2026-12-18T14:49:40.774978+00:00"}
+{"model": "zipformer-base", "transcript": "A PRIME", "moves": [], "commands": [], "latency_ms": 10.24, "rtf": 0.12, "timestamp": "2026-12-18T14:49:42.395831+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT TO", "moves": ["F2"], "commands": [], "latency_ms": 10.23, "rtf": 0.1199, "timestamp": "2026-12-18T14:49:43.685944+00:00"}
+{"model": "zipformer-base", "transcript": "LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 9.05, "rtf": 0.1061, "timestamp": "2026-12-18T14:49:50.424872+00:00"}
+{"model": "zipformer-base", "transcript": "DOWN TOO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 10.19, "rtf": 0.1195, "timestamp": "2026-12-18T14:49:53.325751+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT PRIME", "moves": ["F'"], "commands": [], "latency_ms": 11.5, "rtf": 0.1347, "timestamp": "2026-12-18T14:49:57.767448+00:00"}
+{"model": "zipformer-base", "transcript": "UPRIGHT TOO", "moves": [], "commands": [], "latency_ms": 8.87, "rtf": 0.1039, "timestamp": "2026-12-18T14:50:00.324421+00:00"}
+{"model": "zipformer-base", "transcript": "BACK TO", "moves": ["B2"], "commands": [], "latency_ms": 10.21, "rtf": 0.1197, "timestamp": "2026-12-18T14:50:05.786572+00:00"}
+{"model": "zipformer-base", "transcript": "LAUGHED PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 10.33, "rtf": 0.1211, "timestamp": "2026-12-18T14:50:08.005523+00:00"}
+{"model": "zipformer-base", "transcript": "UPRIGHT PRIME DOWN TOO", "moves": ["D2"], "commands": [], "latency_ms": 11.09, "rtf": 0.13, "timestamp": "2026-12-18T14:50:14.416585+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT BACK PRIME LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 11.53, "rtf": 0.1352, "timestamp": "2026-12-18T14:50:21.157126+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT PRIME", "moves": ["R'"], "commands": [], "latency_ms": 10.58, "rtf": 0.124, "timestamp": "2026-12-18T14:50:25.935183+00:00"}
+{"model": "zipformer-base", "transcript": "FRONT PRIME", "moves": ["F'"], "commands": [], "latency_ms": 9.61, "rtf": 0.1126, "timestamp": "2026-12-18T14:50:27.555545+00:00"}
+{"model": "zipformer-base", "transcript": "A PRIME", "moves": [], "commands": [], "latency_ms": 12.2, "rtf": 0.143, "timestamp": "2026-12-18T14:50:29.188908+00:00"}
+{"model": "zipformer-base", "transcript": "DOWN TOO", "moves": ["D2"], "commands": [], "latency_ms": 10.06, "rtf": 0.1179, "timestamp": "2026-12-18T14:50:34.646029+00:00"}
+{"model": "zipformer-base", "transcript": "BACK TO", "moves": ["B2"], "commands": [], "latency_ms": 9.04, "rtf": 0.106, "timestamp": "2026-12-18T14:50:35.924593+00:00"}
+{"model": "zipformer-base", "transcript": "UP TO", "moves": ["U2"], "commands": [], "latency_ms": 11.36, "rtf": 0.1332, "timestamp": "2026-12-18T14:50:37.466124+00:00"}
+{"model": "zipformer-base", "transcript": "SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 9.36, "rtf": 0.1097, "timestamp": "2026-12-18T14:50:41.985128+00:00"}
+{"model": "zipformer-base", "transcript": "RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 11.2, "rtf": 0.1313, "timestamp": "2026-12-18T14:50:43.267316+00:00"}
+{"model": "zipformer-base", "transcript": "FRON RIPE UNDO", "moves": [], "commands": ["UNDO"], "latency_ms": 9.11, "rtf": 0.1068, "timestamp": "2026-12-18T14:50:50.004571+00:00"}
+{"model": "zipformer-base", "transcript": "WRITE PRIME", "moves": [], "commands": [], "latency_ms": 14.06, "rtf": 0.1648, "timestamp": "2026-12-18T14:50:54.459883+00:00"}
+{"model": "zipformer-base", "transcript": "UP TO STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 9.48, "rtf": 0.1111, "timestamp": "2026-12-18T14:50:56.674797+00:00"}
+{"model": "zipformer-base", "transcript": "HE SAT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 11.13, "rtf": 0.1305, "timestamp": "2026-12-18T14:51:03.076600+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 18.81, "rtf": 0.2204, "timestamp": "2026-12-18T14:52:09.099044+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT DOWN BACK", "moves": ["D", "B"], "commands": [], "latency_ms": 18.87, "rtf": 0.2212, "timestamp": "2026-12-18T14:52:12.599529+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 19.35, "rtf": 0.2269, "timestamp": "2026-12-18T14:52:17.720801+00:00"}
+{"model": "zipformer-20m", "transcript": "FRON RIGHT UP PRIME", "moves": ["U'"], "commands": [], "latency_ms": 18.26, "rtf": 0.2141, "timestamp": "2026-12-18T14:52:22.841050+00:00"}
+{"model": "zipformer-20m", "transcript": "FRAUDD RIGHT UPRIGHT", "moves": ["R"], "commands": [], "latency_ms": 19.33, "rtf": 0.2266, "timestamp": "2026-12-18T14:52:30.182534+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 17.75, "rtf": 0.2081, "timestamp": "2026-12-18T14:52:36.912617+00:00"}
+{"model": "zipformer-20m", "transcript": "UP TO FRONT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 17.76, "rtf": 0.2082, "timestamp": "2026-12-18T14:52:42.711968+00:00"}
+{"model": "zipformer-20m", "transcript": "BACK CRIED TWO LEFT PRIME", "moves": ["L'"], "commands": [], "latency_ms": 18.46, "rtf": 0.2164, "timestamp": "2026-12-18T14:52:49.373314+00:00"}
+{"model": "zipformer-20m", "transcript": "DOWN PRIME", "moves": ["D'"], "commands": [], "latency_ms": 30.08, "rtf": 0.3526, "timestamp": "2026-12-18T14:52:54.505354+00:00"}
+{"model": "zipformer-20m", "transcript": "FRONTU BACK", "moves": ["B"], "commands": [], "latency_ms": 21.15, "rtf": 0.2479, "timestamp": "2026-12-18T14:52:56.466028+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE TWO ARE PRIME FRONTIE", "moves": [], "commands": [], "latency_ms": 19.75, "rtf": 0.2315, "timestamp": "2026-12-18T14:53:04.143634+00:00"}
+{"model": "zipformer-20m", "transcript": "LEFT", "moves": ["L"], "commands": [], "latency_ms": 19.01, "rtf": 0.2229, "timestamp": "2026-12-18T14:53:08.924216+00:00"}
+{"model": "zipformer-20m", "transcript": "TWO DOWN TWO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 18.85, "rtf": 0.2209, "timestamp": "2026-12-18T14:53:12.164177+00:00"}
+{"model": "zipformer-20m", "transcript": "FROM PRIME UP RIGHT TWO", "moves": ["R2"], "commands": [], "latency_ms": 17.66, "rtf": 0.207, "timestamp": "2026-12-18T14:53:17.532208+00:00"}
+{"model": "zipformer-20m", "transcript": "BACK", "moves": ["B"], "commands": [], "latency_ms": 20.55, "rtf": 0.2409, "timestamp": "2026-12-18T14:53:21.725149+00:00"}
+{"model": "zipformer-20m", "transcript": "TO LEFT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 18.9, "rtf": 0.2216, "timestamp": "2026-12-18T14:53:24.023714+00:00"}
+{"model": "zipformer-20m", "transcript": "A BRIGHT PRIME DOWN TO", "moves": ["D2"], "commands": [], "latency_ms": 18.67, "rtf": 0.2189, "timestamp": "2026-12-18T14:53:30.083237+00:00"}
+{"model": "zipformer-20m", "transcript": "FRON BACK PRIME LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 18.77, "rtf": 0.22, "timestamp": "2026-12-18T14:53:36.152741+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE PRIME FRONT PRIME A PRIME", "moves": ["F'"], "commands": [], "latency_ms": 18.04, "rtf": 0.2115, "timestamp": "2026-12-18T14:53:42.552178+00:00"}
+{"model": "zipformer-20m", "transcript": "DOWN TO", "moves": ["D2"], "commands": [], "latency_ms": 24.5, "rtf": 0.2872, "timestamp": "2026-12-18T14:53:47.339507+00:00"}
+{"model": "zipformer-20m", "transcript": "BACK", "moves": ["B"], "commands": [], "latency_ms": 18.45, "rtf": 0.2163, "timestamp": "2026-12-18T14:53:48.353551+00:00"}
+{"model": "zipformer-20m", "transcript": "TWO UP TWO", "moves": ["U2"], "commands": [], "latency_ms": 18.97, "rtf": 0.2224, "timestamp": "2026-12-18T14:53:50.234059+00:00"}
+{"model": "zipformer-20m", "transcript": "SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 18.98, "rtf": 0.2224, "timestamp": "2026-12-18T14:53:54.072992+00:00"}
+{"model": "zipformer-20m", "transcript": "RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 17.67, "rtf": 0.2072, "timestamp": "2026-12-18T14:53:55.351970+00:00"}
+{"model": "zipformer-20m", "transcript": "FRONT RIGHT UNDO", "moves": ["R"], "commands": ["UNDO"], "latency_ms": 18.03, "rtf": 0.2114, "timestamp": "2026-12-18T14:54:01.151785+00:00"}
+{"model": "zipformer-20m", "transcript": "WRITE PRIME", "moves": [], "commands": [], "latency_ms": 21.7, "rtf": 0.2543, "timestamp": "2026-12-18T14:54:06.537165+00:00"}
+{"model": "zipformer-20m", "transcript": "UP TO STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 20.42, "rtf": 0.2394, "timestamp": "2026-12-18T14:54:08.845636+00:00"}
+{"model": "zipformer-20m", "transcript": "WE SAT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 20.05, "rtf": 0.235, "timestamp": "2026-12-18T14:54:14.554901+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT UP FRONT", "moves": ["U", "F"], "commands": [], "latency_ms": 21.6, "rtf": 0.2532, "timestamp": "2026-12-18T14:54:38.542902+00:00"}
+{"model": "zipformer-v2", "transcript": "LAUGH DOWN BER", "moves": ["D"], "commands": [], "latency_ms": 20.57, "rtf": 0.2411, "timestamp": "2026-12-18T14:54:42.722309+00:00"}
+{"model": "zipformer-v2", "transcript": "IGHT UPRIGHT PRIME", "moves": [], "commands": [], "latency_ms": 20.73, "rtf": 0.243, "timestamp": "2026-12-18T14:54:47.843182+00:00"}
+{"model": "zipformer-v2", "transcript": "FRAN RIGHT UP PRIME", "moves": ["U'"], "commands": [], "latency_ms": 20.27, "rtf": 0.2376, "timestamp": "2026-12-18T14:54:53.903712+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT PRIME UP TO RIGHT", "moves": ["R"], "commands": [], "latency_ms": 21.48, "rtf": 0.2517, "timestamp": "2026-12-18T14:54:59.965669+00:00"}
+{"model": "zipformer-v2", "transcript": "DOWN PRIME FRON TO BEC", "moves": [], "commands": [], "latency_ms": 21.28, "rtf": 0.2495, "timestamp": "2026-12-18T14:55:07.636771+00:00"}
+{"model": "zipformer-v2", "transcript": "RY RIGHT TOO", "moves": ["R2"], "commands": [], "latency_ms": 23.77, "rtf": 0.2787, "timestamp": "2026-12-18T14:55:11.819107+00:00"}
+{"model": "zipformer-v2", "transcript": "A PRIME FRONT TO", "moves": ["F2"], "commands": [], "latency_ms": 22.0, "rtf": 0.2579, "timestamp": "2026-12-18T14:55:14.037259+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT TWO DOWN TWO BACK PRIME", "moves": ["B'"], "commands": [], "latency_ms": 21.75, "rtf": 0.2549, "timestamp": "2026-12-18T14:55:21.127777+00:00"}
+{"model": "zipformer-v2", "transcript": "FRON PRIME", "moves": [], "commands": [], "latency_ms": 21.24, "rtf": 0.249, "timestamp": "2026-12-18T14:55:24.966828+00:00"}
+{"model": "zipformer-v2", "transcript": "UP RIGHT TOO", "moves": ["R2"], "commands": [], "latency_ms": 24.93, "rtf": 0.2922, "timestamp": "2026-12-18T14:55:27.180698+00:00"}
+{"model": "zipformer-v2", "transcript": "BACK TO", "moves": ["B2"], "commands": [], "latency_ms": 21.86, "rtf": 0.2562, "timestamp": "2026-12-18T14:55:31.367571+00:00"}
+{"model": "zipformer-v2", "transcript": "LEFT PRIME DOWN", "moves": ["D"], "commands": [], "latency_ms": 22.51, "rtf": 0.2639, "timestamp": "2026-12-18T14:55:33.238366+00:00"}
+{"model": "zipformer-v2", "transcript": "UP RIGHT PRIME DOWN TOO", "moves": ["D2"], "commands": [], "latency_ms": 21.08, "rtf": 0.2471, "timestamp": "2026-12-18T14:55:40.326307+00:00"}
+{"model": "zipformer-v2", "transcript": "FRON BACK PRIME LEFT TO", "moves": ["L2"], "commands": [], "latency_ms": 20.23, "rtf": 0.2372, "timestamp": "2026-12-18T14:55:46.045240+00:00"}
+{"model": "zipformer-v2", "transcript": "RIGHT PRIME", "moves": ["R'"], "commands": [], "latency_ms": 23.11, "rtf": 0.2708, "timestamp": "2026-12-18T14:55:50.829038+00:00"}
+{"model": "zipformer-v2", "transcript": "FROM PRIME", "moves": [], "commands": [], "latency_ms": 21.72, "rtf": 0.2546, "timestamp": "2026-12-18T14:55:52.107444+00:00"}
+{"model": "zipformer-v2", "transcript": "ARE PRIME", "moves": [], "commands": [], "latency_ms": 28.0, "rtf": 0.3283, "timestamp": "2026-12-18T14:55:53.393649+00:00"}
+{"model": "zipformer-v2", "transcript": "DOWN TOO BACK TO UP TWO", "moves": ["U2"], "commands": [], "latency_ms": 23.59, "rtf": 0.2765, "timestamp": "2026-12-18T14:56:01.078501+00:00"}
+{"model": "zipformer-v2", "transcript": "SCRAMBLE RIGHT UP", "moves": ["R", "U"], "commands": [], "latency_ms": 21.89, "rtf": 0.2566, "timestamp": "2026-12-18T14:56:06.197574+00:00"}
+{"model": "zipformer-v2", "transcript": "FRAN BRIGHT ANDU", "moves": [], "commands": [], "latency_ms": 21.61, "rtf": 0.2533, "timestamp": "2026-12-18T14:56:13.277579+00:00"}
+{"model": "zipformer-v2", "transcript": "WRITE PRIME", "moves": [], "commands": [], "latency_ms": 21.01, "rtf": 0.2463, "timestamp": "2026-12-18T14:56:17.806067+00:00"}
+{"model": "zipformer-v2", "transcript": "UP", "moves": ["U"], "commands": [], "latency_ms": 22.09, "rtf": 0.2589, "timestamp": "2026-12-18T14:56:18.748284+00:00"}
+{"model": "zipformer-v2", "transcript": "TOOSE STOP", "moves": [], "commands": ["STOP_TIMER"], "latency_ms": 24.7, "rtf": 0.2895, "timestamp": "2026-12-18T14:56:20.970395+00:00"}
+{"model": "zipformer-v2", "transcript": "WE SAT BACK TO ZERO SCRAMBLE", "moves": [], "commands": ["SCRAMBLE"], "latency_ms": 21.33, "rtf": 0.25, "timestamp": "2026-12-18T14:56:27.366772+00:00"}

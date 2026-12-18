@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Voice Rubik's Cube</title>
+  <script src="https://cdn.cubing.net/v0/js/cubing/twisty" type="module"></script>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --danger: #ef4444;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(320px, 460px) 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    twisty-player {
+      width: 100%;
+      height: 420px;
+      background: #0b1120;
+      border-radius: 10px;
+    }
+    .timer-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .timer-time {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .timer-time.running { color: var(--accent); }
+    .timer-time.solved { color: var(--ok); }
+    .timer-time.stopped { color: #fde047; }
+    .timer-status {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .timer-actions {
+      display: flex;
+      gap: 6px;
+      margin-top: 6px;
+      justify-content: flex-end;
+    }
+    .timer-actions button {
+      padding: 5px 10px;
+      font-size: 0.8rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    button, select {
+      background: #0f172a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    button.primary { background: var(--accent); color: #0f172a; border: none; font-weight: 600; }
+    button.recording { background: var(--danger); color: #fff; border: none; font-weight: 600; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .metric {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    .metric span { display: block; font-size: 0.75rem; color: var(--muted); }
+    .metric strong { font-size: 1.05rem; }
+    .dot {
+      display: inline-block;
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      background: var(--muted);
+      margin-right: 6px;
+    }
+    .dot.live { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
+    .box {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      min-height: 76px;
+      margin-bottom: 12px;
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+    .label { font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .partial { color: var(--accent); font-style: italic; }
+    .moves { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #fde047; word-break: break-word; }
+    .cheat {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .cheat code { color: var(--text); background: #0f172a; padding: 2px 6px; border-radius: 4px; }
+    #errorBox { display: none; color: #fecaca; background: #7f1d1d; padding: 10px 12px; border-radius: 8px; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Real-Time Voice Rubik's Cube (Local ASR)</h1>
+    <div>
+      <label for="modelSelect" style="color: var(--muted); margin-right: 6px;">Local Model:</label>
+      <select id="modelSelect"></select>
+    </div>
+  </header>
+
+  <div id="errorBox"></div>
+
+  <div class="grid">
+    <div class="card">
+      <twisty-player id="cube" puzzle="3x3x3" control-panel="none" background="none"></twisty-player>
+
+      <div class="timer-box">
+        <div>
+          <div class="label" style="margin-bottom: 2px;">Solve Timer</div>
+          <div id="timerText" class="timer-time">00:00.00</div>
+        </div>
+        <div style="text-align: right;">
+          <div id="timerStatus" class="timer-status">Idle</div>
+          <div class="timer-actions">
+            <button id="stopTimerBtn">Stop Timer</button>
+            <button id="resetTimerBtn">Reset Timer</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls" style="margin-top: 14px; margin-bottom: 0;">
+        <button id="scrambleBtn">Scramble</button>
+        <button id="undoBtn">Undo</button>
+        <button id="resetBtn">Reset</button>
+        <button id="exportBtn">Export Log (JSON)</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="controls">
+        <button id="toggleBtn" class="primary">Start Listening</button>
+        <button id="clearBtn">Clear Transcript</button>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <span>Status</span>
+          <strong><span id="statusDot" class="dot"></span><span id="statusText">Idle</span></strong>
+        </div>
+        <div class="metric">
+          <span>Chunk Latency</span>
+          <strong id="latencyText">0 ms</strong>
+        </div>
+        <div class="metric">
+          <span>Avg Latency</span>
+          <strong id="avgLatencyText">0 ms</strong>
+        </div>
+        <div class="metric">
+          <span>RTF</span>
+          <strong id="rtfText">0.000</strong>
+        </div>
+      </div>
+
+      <div class="label">Live Partial Transcription (Real-Time)</div>
+      <div id="partialBox" class="box partial">Waiting for speech...</div>
+
+      <div class="label">Finalized Utterances</div>
+      <div id="finalBox" class="box" style="max-height: 140px; overflow-y: auto;"></div>
+
+      <div class="label">Executed Moves</div>
+      <div id="movesBox" class="box moves" style="min-height: 48px;"></div>
+
+      <div class="label">Voice Command Reference</div>
+      <div class="cheat">
+        <div><code>right / left</code> → R / L</div>
+        <div><code>up / down</code> → U / D</div>
+        <div><code>front / back</code> → F / B</div>
+        <div><code>... prime</code> → Counter-clockwise</div>
+        <div><code>... two</code> → 180° turn</div>
+        <div><code>scramble / undo / reset</code></div>
+        <div><code>stop / done / finish</code> → Stop timer</div>
+        <div><code>reset timer / back to zero</code> → Timer 00:00.00</div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    const cube = document.getElementById("cube");
+    const modelSelect = document.getElementById("modelSelect");
+    const toggleBtn = document.getElementById("toggleBtn");
+    const statusDot = document.getElementById("statusDot");
+    const statusText = document.getElementById("statusText");
+    const latencyText = document.getElementById("latencyText");
+    const avgLatencyText = document.getElementById("avgLatencyText");
+    const rtfText = document.getElementById("rtfText");
+    const partialBox = document.getElementById("partialBox");
+    const finalBox = document.getElementById("finalBox");
+    const movesBox = document.getElementById("movesBox");
+    const errorBox = document.getElementById("errorBox");
+    const timerText = document.getElementById("timerText");
+    const timerStatus = document.getElementById("timerStatus");
+
+    let ws = null;
+    let audioCtx = null;
+    let mediaStream = null;
+    let processor = null;
+    let listening = false;
+    let moveHistory = [];
+    let latencies = [];
+    let sessionLogs = [];
+
+    // --- 3x3x3 Facelet State Tracker (U, R, F, D, L, B) ---
+    const FACE_BASE = { U: 0, R: 9, F: 18, D: 27, L: 36, B: 45 };
+    const SIDE_CYCLES = {
+      U: [[18, 36, 45, 9], [19, 37, 46, 10], [20, 38, 47, 11]],
+      D: [[24, 15, 51, 42], [25, 16, 52, 43], [26, 17, 53, 44]],
+      R: [[20, 2, 51, 29], [23, 5, 48, 32], [26, 8, 45, 35]],
+      L: [[0, 18, 27, 53], [3, 21, 30, 50], [6, 24, 33, 47]],
+      F: [[6, 9, 29, 44], [7, 12, 28, 41], [8, 15, 27, 38]],
+      B: [[2, 36, 33, 17], [1, 39, 34, 14], [0, 42, 35, 11]],
+    };
+
+    function createSolvedState() {
+      const s = [];
+      for (const c of ["U", "R", "F", "D", "L", "B"]) {
+        for (let i = 0; i < 9; i++) s.push(c);
+      }
+      return s;
+    }
+
+    function rotateFaceCW(s, base) {
+      const f = s.slice(base, base + 9);
+      s[base + 0] = f[6]; s[base + 1] = f[3]; s[base + 2] = f[0];
+      s[base + 3] = f[7]; s[base + 4] = f[4]; s[base + 5] = f[1];
+      s[base + 6] = f[8]; s[base + 7] = f[5]; s[base + 8] = f[2];
+    }
+
+    function cycle4(s, a, b, c, d) {
+      const tmp = s[d];
+      s[d] = s[c];
+      s[c] = s[b];
+      s[b] = s[a];
+      s[a] = tmp;
+    }
+
+    function applyMoveToState(s, move) {
+      if (!move) return;
+      const face = move[0];
+      if (!(face in FACE_BASE)) return;
+      let times = 1;
+      if (move.endsWith("2")) times = 2;
+      else if (move.endsWith("'")) times = 3;
+      for (let t = 0; t < times; t++) {
+        rotateFaceCW(s, FACE_BASE[face]);
+        for (const [a, b, c, d] of SIDE_CYCLES[face]) {
+          cycle4(s, a, b, c, d);
+        }
+      }
+    }
+
+    function isCubeSolved(s) {
+      for (const base of [0, 9, 18, 27, 36, 45]) {
+        const c = s[base];
+        for (let i = 1; i < 9; i++) {
+          if (s[base + i] !== c) return false;
+        }
+      }
+      return true;
+    }
+
+    let cubeState = createSolvedState();
+
+    // --- Solve Timer ---
+    let timerState = "idle"; // "idle" | "ready" | "running" | "stopped" | "solved"
+    let timerStartMs = 0;
+    let timerInterval = null;
+    let elapsedMs = 0;
+
+    function formatTime(ms) {
+      const totalCs = Math.floor(Math.max(0, ms) / 10);
+      const cs = totalCs % 100;
+      const totalSec = Math.floor(totalCs / 100);
+      const sec = totalSec % 60;
+      const min = Math.floor(totalSec / 60);
+      return `${String(min).padStart(2, "0")}:${String(sec).padStart(2, "0")}.${String(cs).padStart(2, "0")}`;
+    }
+
+    function updateTimerDisplay(ms, state, label) {
+      timerText.textContent = formatTime(ms);
+      timerText.className = "timer-time" + (
+        state === "running" ? " running" :
+        state === "solved" ? " solved" :
+        state === "stopped" ? " stopped" : ""
+      );
+      timerStatus.textContent = label;
+    }
+
+    function startTimer() {
+      if (timerState === "running") return;
+      timerStartMs = performance.now();
+      elapsedMs = 0;
+      timerState = "running";
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        elapsedMs = performance.now() - timerStartMs;
+        updateTimerDisplay(elapsedMs, "running", "Running...");
+      }, 30);
+      updateTimerDisplay(0, "running", "Running...");
+    }
+
+    function stopTimer(reason = "Stopped", solved = false) {
+      if (timerState !== "running") return;
+      elapsedMs = performance.now() - timerStartMs;
+      clearInterval(timerInterval);
+      timerInterval = null;
+      timerState = solved ? "solved" : "stopped";
+      updateTimerDisplay(elapsedMs, timerState, reason);
+    }
+
+    function resetTimer(ready = false) {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      elapsedMs = 0;
+      timerState = ready ? "ready" : "idle";
+      updateTimerDisplay(0, timerState, ready ? "Ready (move to start)" : "Idle");
+    }
+
+    function resetTimerOnly() {
+      resetTimer(!isCubeSolved(cubeState));
+    }
+
+    function showError(msg) {
+      errorBox.textContent = msg;
+      errorBox.style.display = "block";
+    }
+    function clearError() {
+      errorBox.style.display = "none";
+    }
+
+    async function loadModels() {
+      const res = await fetch("/api/models");
+      const data = await res.json();
+      modelSelect.innerHTML = "";
+      if (!data.models.length) {
+        const opt = document.createElement("option");
+        opt.value = "";
+        opt.textContent = "No local models found in models/";
+        modelSelect.appendChild(opt);
+        showError("No local sherpa-onnx models found in models/. Put a model folder with tokens.txt and encoder/decoder/joiner .onnx files inside models/.");
+        return;
+      }
+      data.models.forEach((m) => {
+        const opt = document.createElement("option");
+        opt.value = m;
+        opt.textContent = m;
+        modelSelect.appendChild(opt);
+      });
+    }
+
+    function generateLocalScramble(length = 20) {
+      const faces = ["R", "L", "U", "D", "F", "B"];
+      const mods = ["", "'", "2"];
+      const moves = [];
+      let lastFace = "";
+      for (let i = 0; i < length; i++) {
+        let face;
+        do {
+          face = faces[Math.floor(Math.random() * faces.length)];
+        } while (face === lastFace);
+        lastFace = face;
+        moves.push(face + mods[Math.floor(Math.random() * mods.length)]);
+      }
+      return moves;
+    }
+
+    function applyMove(move) {
+      if (timerState === "ready" || timerState === "idle") {
+        startTimer();
+      }
+      cube.experimentalAddMove(move, { cancel: false });
+      applyMoveToState(cubeState, move);
+      moveHistory.push(move);
+      movesBox.textContent = moveHistory.join(" ");
+
+      if (timerState === "running" && isCubeSolved(cubeState)) {
+        stopTimer("Solved!", true);
+      }
+    }
+
+    function undoMove() {
+      if (!moveHistory.length) return;
+      const last = moveHistory.pop();
+      let inv = last;
+      if (last.endsWith("'")) inv = last.slice(0, -1);
+      else if (!last.endsWith("2")) inv = last + "'";
+      cube.experimentalAddMove(inv, { cancel: false });
+      applyMoveToState(cubeState, inv);
+      movesBox.textContent = moveHistory.join(" ");
+
+      if (timerState === "running" && isCubeSolved(cubeState)) {
+        stopTimer("Solved!", true);
+      }
+    }
+
+    function scrambleCube() {
+      let scrambleMoves;
+      do {
+        scrambleMoves = generateLocalScramble(20);
+        cubeState = createSolvedState();
+        scrambleMoves.forEach((m) => applyMoveToState(cubeState, m));
+      } while (isCubeSolved(cubeState));
+
+      cube.experimentalSetupAlg = scrambleMoves.join(" ");
+      cube.alg = "";
+      moveHistory = [];
+      movesBox.textContent = "";
+      resetTimer(true);
+    }
+
+    function resetCube() {
+      cube.experimentalSetupAlg = "";
+      cube.alg = "";
+      cubeState = createSolvedState();
+      moveHistory = [];
+      movesBox.textContent = "";
+      resetTimer(false);
+    }
+
+    function handleCommand(cmd) {
+      if (cmd === "SCRAMBLE") scrambleCube();
+      else if (cmd === "RESET") resetCube();
+      else if (cmd === "UNDO") undoMove();
+      else if (cmd === "STOP_TIMER") stopTimer("Stopped (voice)", false);
+      else if (cmd === "RESET_TIMER") resetTimerOnly();
+    }
+
+    function downsampleTo16k(buffer, inputSampleRate) {
+      if (inputSampleRate === 16000) return buffer;
+      const ratio = inputSampleRate / 16000;
+      const outLen = Math.round(buffer.length / ratio);
+      const out = new Float32Array(outLen);
+      for (let i = 0; i < outLen; i++) {
+        out[i] = buffer[Math.min(Math.floor(i * ratio), buffer.length - 1)];
+      }
+      return out;
+    }
+
+    async function startListening() {
+      clearError();
+      const selectedModel = modelSelect.value;
+      const wsProto = location.protocol === "https:" ? "wss" : "ws";
+      ws = new WebSocket(`${wsProto}://${location.host}/ws/asr?model=${encodeURIComponent(selectedModel)}`);
+
+      ws.onmessage = (event) => {
+        const data = JSON.parse(event.data);
+        if (data.type === "error") {
+          showError(data.message);
+          stopListening();
+          return;
+        }
+        if (data.latency_ms !== undefined) {
+          latencyText.textContent = `${data.latency_ms} ms`;
+          latencies.push(data.latency_ms);
+          const avg = latencies.reduce((a, b) => a + b, 0) / latencies.length;
+          avgLatencyText.textContent = `${avg.toFixed(1)} ms`;
+        }
+        if (data.rtf !== undefined) {
+          rtfText.textContent = data.rtf.toFixed(3);
+        }
+        if (data.type === "partial") {
+          partialBox.textContent = data.text || "...";
+        } else if (data.type === "final") {
+          partialBox.textContent = "Listening...";
+          const line = document.createElement("div");
+          line.textContent = `[${new Date().toLocaleTimeString()}] ${data.text}`;
+          finalBox.prepend(line);
+          sessionLogs.push(data);
+        }
+        if (data.moves) data.moves.forEach(applyMove);
+        if (data.commands) data.commands.forEach(handleCommand);
+      };
+
+      ws.onopen = async () => {
+        try {
+          mediaStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          const source = audioCtx.createMediaStreamSource(mediaStream);
+          processor = audioCtx.createScriptProcessor(4096, 1, 1);
+
+          processor.onaudioprocess = (e) => {
+            if (!ws || ws.readyState !== WebSocket.OPEN) return;
+            const input = e.inputBuffer.getChannelData(0);
+            const pcm16k = downsampleTo16k(input, audioCtx.sampleRate);
+            ws.send(pcm16k.buffer);
+          };
+
+          source.connect(processor);
+          processor.connect(audioCtx.destination);
+
+          listening = true;
+          toggleBtn.textContent = "Stop Listening";
+          toggleBtn.className = "recording";
+          statusDot.classList.add("live");
+          statusText.textContent = "Listening";
+          partialBox.textContent = "Listening...";
+        } catch (err) {
+          showError("Microphone access failed: " + err.message);
+          stopListening();
+        }
+      };
+
+      ws.onerror = () => showError("WebSocket connection error.");
+    }
+
+    function stopListening() {
+      listening = false;
+      if (processor) { processor.disconnect(); processor = null; }
+      if (audioCtx) { audioCtx.close(); audioCtx = null; }
+      if (mediaStream) { mediaStream.getTracks().forEach((t) => t.stop()); mediaStream = null; }
+      if (ws) { ws.close(); ws = null; }
+      toggleBtn.textContent = "Start Listening";
+      toggleBtn.className = "primary";
+      statusDot.classList.remove("live");
+      statusText.textContent = "Idle";
+    }
+
+    toggleBtn.onclick = () => (listening ? stopListening() : startListening());
+    document.getElementById("scrambleBtn").onclick = scrambleCube;
+    document.getElementById("undoBtn").onclick = undoMove;
+    document.getElementById("resetBtn").onclick = resetCube;
+    document.getElementById("stopTimerBtn").onclick = () => stopTimer("Stopped (manual)", false);
+    document.getElementById("resetTimerBtn").onclick = resetTimerOnly;
+    document.getElementById("clearBtn").onclick = () => {
+      finalBox.innerHTML = "";
+      partialBox.textContent = "Waiting for speech...";
+      latencies = [];
+      avgLatencyText.textContent = "0 ms";
+    };
+    document.getElementById("exportBtn").onclick = () => {
+      const blob = new Blob([JSON.stringify(sessionLogs, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "voice_rubiks_session_log.json";
+      a.click();
+    };
+
+    loadModels();
+  </script>
+</body>
+</html>

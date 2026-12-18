@@ -1,0 +1,59 @@
+model,cmd_no,reference,hypothesis,S,D,I,N,wer_pct,expected_action,parsed_action,action_match,chunks_split,avg_latency_ms,avg_rtf
+zipformer-20m,1,right up front,right up front,0,0,0,3,0.0,R U F,R U F,Yes,1,18.81,0.2204
+zipformer-20m,2,left down back,left down back,0,0,0,3,0.0,L D B,L D B,Yes,1,18.87,0.2212
+zipformer-20m,3,right up right prime,right upright prime,1,1,0,4,50.0,R U R',R,No,1,19.35,0.2269
+zipformer-20m,4,front right up prime,fron right up prime,1,0,0,4,25.0,F R U',R U',No,1,18.26,0.2141
+zipformer-20m,5,left prime up two right,left prime up to right,1,0,0,5,20.0,L' U2 R,L' U2 R,Yes,1,17.75,0.2081
+zipformer-20m,6,up two front prime down,up to front prime down,1,0,0,5,20.0,U2 F' D,U2 F' D,Yes,1,17.76,0.2082
+zipformer-20m,7,back right two left prime,back cried two left prime,1,0,0,5,20.0,B R2 L',B L',No,1,18.46,0.2164
+zipformer-20m,8,down prime front two back,down prime frontu back,1,1,0,5,40.0,D' F2 B,D' B,No,2,25.61,0.3003
+zipformer-20m,9,right two up prime front two,write two are prime frontie,3,1,0,6,66.67,R2 U' F2,,No,1,19.75,0.2315
+zipformer-20m,10,left two down two back prime,left two down two back prime,0,0,0,6,0.0,L2 D2 B',L2 D2 B',Yes,2,18.93,0.2219
+zipformer-20m,11,front prime up right two,from prime up right two,1,0,0,5,20.0,F' U R2,U R2,No,1,17.66,0.207
+zipformer-20m,12,back two left prime down,back to left prime down,1,0,0,5,20.0,B2 L' D,B2 L' D,Yes,2,19.73,0.2313
+zipformer-20m,13,up right prime down two,a bright prime down to,3,0,0,5,60.0,U R' D2,D2,No,1,18.67,0.2189
+zipformer-20m,14,front back prime left two,fron back prime left to,2,0,0,5,40.0,F B' L2,B' L2,No,1,18.77,0.22
+zipformer-20m,15,right prime front prime up prime,write prime front prime a prime,2,0,0,6,33.33,R' F' U',F',No,1,18.04,0.2115
+zipformer-20m,16,down two back two up two,down to back two up two,1,0,0,6,16.67,D2 B2 U2,D2 B2 U2,Yes,3,20.64,0.242
+zipformer-20m,17,scramble right up,scramble right up,0,0,0,3,0.0,R U SCRAMBLE,R U SCRAMBLE,Yes,2,18.33,0.2148
+zipformer-20m,18,front right undo,front right undo,0,0,0,3,0.0,F R UNDO,F R UNDO,Yes,1,18.03,0.2114
+zipformer-20m,19,right prime up two stop,write prime up to stop,2,0,0,5,40.0,R' U2 STOP_TIMER,U2 STOP_TIMER,No,2,21.06,0.2469
+zipformer-20m,20,reset back to zero scramble,we sat back to zero scramble,1,0,1,5,40.0,RESET RESET_TIMER SCRAMBLE,RESET_TIMER SCRAMBLE,No,1,20.05,0.235
+zipformer-base,1,right up front,right up from,1,0,0,3,33.33,R U F,R U,No,1,9.05,0.1061
+zipformer-base,2,left down back,left down back,0,0,0,3,0.0,L D B,L D B,Yes,1,10.89,0.1277
+zipformer-base,3,right up right prime,right up right prime,0,0,0,4,0.0,R U R',R U R',Yes,1,10.56,0.1238
+zipformer-base,4,front right up prime,front right upright,1,1,0,4,50.0,F R U',F R,No,1,10.09,0.1183
+zipformer-base,5,left prime up two right,left prime up to right,1,0,0,5,20.0,L' U2 R,L' U2 R,Yes,3,10.26,0.1203
+zipformer-base,6,up two front prime down,up to front prime down,1,0,0,5,20.0,U2 F' D,U2 F' D,Yes,1,10.74,0.1258
+zipformer-base,7,back right two left prime,back right to laughed prime,2,0,0,5,40.0,B R2 L',B R2,No,3,10.29,0.1206
+zipformer-base,8,down prime front two back,down prime fronto back,1,1,0,5,40.0,D' F2 B,D' B,No,2,10.99,0.1288
+zipformer-base,9,right two up prime front two,right to a prime front to,3,0,0,6,50.0,R2 U' F2,R2 F2,No,3,10.03,0.1176
+zipformer-base,10,left two down two back prime,left to down too back prime,2,0,0,6,33.33,L2 D2 B',L2 D2 B',Yes,2,9.62,0.1128
+zipformer-base,11,front prime up right two,front prime upright too,2,1,0,5,60.0,F' U R2,F',No,2,10.18,0.1193
+zipformer-base,12,back two left prime down,back to laughed prime down,2,0,0,5,40.0,B2 L' D,B2 D,No,2,10.27,0.1204
+zipformer-base,13,up right prime down two,upright prime down too,2,1,0,5,60.0,U R' D2,D2,No,1,11.09,0.13
+zipformer-base,14,front back prime left two,front back prime left to,1,0,0,5,20.0,F B' L2,F B' L2,Yes,1,11.53,0.1352
+zipformer-base,15,right prime front prime up prime,right prime front prime a prime,1,0,0,6,16.67,R' F' U',R' F',No,3,10.8,0.1265
+zipformer-base,16,down two back two up two,down too back to up to,3,0,0,6,50.0,D2 B2 U2,D2 B2 U2,Yes,3,10.15,0.119
+zipformer-base,17,scramble right up,scramble right up,0,0,0,3,0.0,R U SCRAMBLE,R U SCRAMBLE,Yes,2,10.28,0.1205
+zipformer-base,18,front right undo,fron ripe undo,2,0,0,3,66.67,F R UNDO,UNDO,No,1,9.11,0.1068
+zipformer-base,19,right prime up two stop,write prime up to stop,2,0,0,5,40.0,R' U2 STOP_TIMER,U2 STOP_TIMER,No,2,11.77,0.138
+zipformer-base,20,reset back to zero scramble,he sat back to zero scramble,1,0,1,5,40.0,RESET RESET_TIMER SCRAMBLE,RESET_TIMER SCRAMBLE,No,1,11.13,0.1305
+zipformer-v2,1,right up front,right up front,0,0,0,3,0.0,R U F,R U F,Yes,1,21.6,0.2532
+zipformer-v2,2,left down back,laugh down ber,2,0,0,3,66.67,L D B,D,No,1,20.57,0.2411
+zipformer-v2,3,right up right prime,ight upright prime,2,1,0,4,75.0,R U R',,No,1,20.73,0.243
+zipformer-v2,4,front right up prime,fran right up prime,1,0,0,4,25.0,F R U',R U',No,1,20.27,0.2376
+zipformer-v2,5,left prime up two right,left prime up to right,1,0,0,5,20.0,L' U2 R,L' U2 R,Yes,1,21.48,0.2517
+zipformer-v2,8,down prime front two back,down prime fron to bec,3,0,0,5,60.0,D' F2 B,D',No,1,21.28,0.2495
+zipformer-v2,9,right two up prime front two,ry right too a prime front to,3,0,1,6,66.67,R2 U' F2,R2 F2,No,2,22.88,0.2683
+zipformer-v2,10,left two down two back prime,left two down two back prime,0,0,0,6,0.0,L2 D2 B',L2 D2 B',Yes,1,21.75,0.2549
+zipformer-v2,11,front prime up right two,fron prime up right too,2,0,0,5,40.0,F' U R2,U R2,No,2,23.09,0.2706
+zipformer-v2,12,back two left prime down,back to left prime down,1,0,0,5,20.0,B2 L' D,B2 L' D,Yes,2,22.19,0.2601
+zipformer-v2,13,up right prime down two,up right prime down too,1,0,0,5,20.0,U R' D2,U R' D2,Yes,1,21.08,0.2471
+zipformer-v2,14,front back prime left two,fron back prime left to,2,0,0,5,40.0,F B' L2,B' L2,No,1,20.23,0.2372
+zipformer-v2,15,right prime front prime up prime,right prime from prime are prime,2,0,0,6,33.33,R' F' U',R',No,3,24.28,0.2846
+zipformer-v2,16,down two back two up two,down too back to up two,2,0,0,6,33.33,D2 B2 U2,D2 B2 U2,Yes,1,23.59,0.2765
+zipformer-v2,17,scramble right up,scramble right up,0,0,0,3,0.0,R U SCRAMBLE,R U SCRAMBLE,Yes,1,21.89,0.2566
+zipformer-v2,18,front right undo,fran bright andu,3,0,0,3,100.0,F R UNDO,,No,1,21.61,0.2533
+zipformer-v2,19,right prime up two stop,write prime up toose stop,2,0,0,5,40.0,R' U2 STOP_TIMER,U STOP_TIMER,No,3,22.6,0.2649
+zipformer-v2,20,reset back to zero scramble,we sat back to zero scramble,1,0,1,5,40.0,RESET RESET_TIMER SCRAMBLE,RESET_TIMER SCRAMBLE,No,1,21.33,0.25
